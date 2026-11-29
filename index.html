@@ -12263,15 +12263,54 @@
       </div>
     </section>
     <section class="outro relative z-2 pb-100">
+      <style>
+        .outro_title {
+          font-size: calc(105 * var(--spacing-head)) !important;
+          line-height: 1.1 !important;
+        }
+        .outro_line + .outro_line {
+          margin-top: 3.8em;
+        }
+        @media screen and (width <= 1023px) {
+          .outro_title {
+            font-size: calc(52 * var(--spacing)) !important;
+          }
+          .outro_line + .outro_line {
+            margin-top: 3.4em;
+          }
+        }
+        @media screen and (width <= 767px) {
+          .outro_title {
+            font-size: calc(42 * var(--spacing)) !important;
+          }
+          .outro_line + .outro_line {
+            margin-top: 3.0em;
+          }
+        }
+        @media screen and (width <= 479px) {
+          .outro_title {
+            font-size: calc(26 * var(--spacing)) !important;
+            --wave: .31;
+          }
+          .outro_line + .outro_line {
+            margin-top: 2.5em;
+          }
+        }
+      </style>
       <div class="container max-w-none px-cont">
-        <h2 class="sr-only">Shipped weekly, shaped by you</h2>
-        <div class="outro_title pt-[4em] text-black" aria-hidden="true" style="--px: 1">
+        <h2 class="sr-only">Ideas don&#39;t build themselves. We make them happen.</h2>
+        <div class="outro_title pt-[3.5em] text-black" aria-hidden="true" style="--px: 1;">
           <div class="outro_line flex justify-between" data-footer-open="top 10%">
-            <div>Shipped</div>
-            <div class="[transform:translate3d(0,calc(var(--px)*var(--wave,1)*-2em),0)]">weekly,</div>
-            <div class="[transform:translate3d(0,calc(var(--px)*var(--wave,1)*-4em),0)]">shaped</div>
-            <div class="[transform:translate3d(0,calc(var(--px)*var(--wave,1)*-2em),0)]">by</div>
-            <div>you</div>
+            <div>Ideas</div>
+            <div class="[transform:translate3d(0,calc(var(--px)*var(--wave,1)*-2em),0)]">don&#39;t</div>
+            <div class="[transform:translate3d(0,calc(var(--px)*var(--wave,1)*-2em),0)]">build</div>
+            <div>themselves.</div>
+          </div>
+          <div class="outro_line flex justify-between">
+            <div>We</div>
+            <div class="[transform:translate3d(0,calc(var(--px)*var(--wave,1)*-2em),0)]">make</div>
+            <div class="[transform:translate3d(0,calc(var(--px)*var(--wave,1)*-2em),0)]">them</div>
+            <div>happen.</div>
           </div>
         </div>
       </div>
