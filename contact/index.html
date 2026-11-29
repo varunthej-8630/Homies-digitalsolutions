@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Homies — Start a Project</title>
+  <link rel="icon" type="image/png" href="../homies-symbol.png">
+  <meta name="description" content="Tell us about your idea, requirements, and vision. We will prepare a tailored proposal for your project.">
+
+  <!-- Website Fonts -->
+  <style>
+    @font-face {
+      font-family: "Saans VF";
+      src: url("https://loopsii.com/_astro/fonts/f1306f12b629075b.woff2?dpl=dpl_74aUw43o7S3n9NFJ1ZxBM24TaWuz") format("woff2");
+      font-display: swap;
+      font-weight: 300 900;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Caveat VF";
+      src: url("https://loopsii.com/_astro/fonts/fd3499837a53ca88.woff2?dpl=dpl_74aUw43o7S3n9NFJ1ZxBM24TaWuz") format("woff2");
+      font-display: swap;
+      font-weight: 400 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Geist Mono";
+      src: url("https://loopsii.com/_astro/fonts/181a29443484632f.woff2?dpl=dpl_74aUw43o7S3n9NFJ1ZxBM24TaWuz") format("woff2");
+      font-display: swap;
+      font-weight: 400 600;
+      font-style: normal;
+    }
+  </style>
+
+  <style>
+    :root {
+      --font-title: "Saans VF", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      --font-hand: "Caveat VF", "Caveat", cursive, sans-serif;
+      --font-mono: "Geist Mono", monospace;
+      --font-body: var(--font-title);
+      --color-black: #000000;
+      --color-white: #ffffff;
+      --color-bg: #FAF9F7;
+      --color-orange: #FF7F51;
+      --color-orange-subtle: rgba(255, 127, 81, 0.08);
+      --color-border: rgba(0, 0, 0, 0.12);
+      --color-border-hover: rgba(0, 0, 0, 0.35);
+      --color-text-secondary: #555555;
+      --color-text-muted: #888888;
+      --radius-pill: 9999px;
+      --radius-box: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      background-color: var(--color-bg);
+      background-image: linear-gradient(90deg, rgba(255, 110, 110, 0.08) 1px, transparent 1px), linear-gradient(rgba(255, 110, 110, 0.08) 1px, transparent 1px);
+      background-size: 34px 34px;
+      color: var(--color-black);
+      font-family: var(--font-body);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.4;
+      position: relative;
+    }
+
+    /* Minimal Top Navigation */
+    header {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 24px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 10;
+    }
+
+    .nav-logo-link {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      transition: opacity 0.2s ease;
+    }
+
+    .nav-logo-link:hover {
+      opacity: 0.8;
+    }
+
+    .nav-logo-img {
+      height: 38px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 18px;
+      border-radius: var(--radius-pill);
+      background: #FFFFFF;
+      border: 1px solid var(--color-border);
+      color: var(--color-black);
+      font-size: 13.5px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+
+    .nav-back-btn:hover {
+      background: #F3F3F3;
+      border-color: var(--color-border-hover);
+      transform: translateX(-2px);
+    }
+
+    .nav-back-btn svg {
+      width: 14px;
+      height: 14px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* Main Container */
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 16px 20px 80px;
+      position: relative;
+      z-index: 5;
+    }
+
+    /* Main Enquiry Card / Section Container */
+    .enquiry-panel {
+      background: #FFFFFF;
+      border: 1px solid var(--color-border);
+      border-radius: 24px;
+      box-shadow: 0 12px 36px -8px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.04);
+      padding: 48px 52px;
+      position: relative;
+    }
+
+    @media (max-width: 768px) {
+      .enquiry-panel {
+        padding: 32px 22px;
+        border-radius: 20px;
+      }
+      header {
+        padding: 18px 18px 8px;
+      }
+      main {
+        padding: 8px 14px 60px;
+      }
+    }
+
+    /* Progress Tracker */
+    .progress-header {
+      margin-bottom: 32px;
+    }
+
+    .progress-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .step-hand-note {
+      font-family: var(--font-hand);
+      font-size: 20px;
+      color: var(--color-orange);
+      font-weight: 600;
+    }
+
+    .step-counter {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--color-text-muted);
+      letter-spacing: -0.01em;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 3px;
+      background: rgba(0, 0, 0, 0.06);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 25%;
+      background: var(--color-orange);
+      border-radius: var(--radius-pill);
+      transition: width 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Step Headings */
+    .step-header-wrap {
+      margin-bottom: 30px;
+    }
+
+    .step-section-note {
+      font-family: var(--font-hand);
+      font-size: 18px;
+      color: #777777;
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .step-heading {
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--color-black);
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+
+    @media (max-width: 640px) {
+      header {
+        padding: 16px 14px 6px;
+      }
+      .nav-logo-img {
+        height: 32px;
+      }
+      .nav-back-btn {
+        padding: 6px 12px;
+        font-size: 12.5px;
+      }
+      main {
+        padding: 6px 10px 40px;
+      }
+      .enquiry-panel {
+        padding: 24px 16px;
+        border-radius: 18px;
+      }
+      .step-heading {
+        font-size: 26px;
+      }
+      .option-item {
+        padding: 14px 16px;
+      }
+      .option-title {
+        font-size: 14.5px;
+      }
+      .option-desc {
+        font-size: 12px;
+      }
+      .actions-footer {
+        flex-direction: column-reverse;
+        gap: 10px;
+        align-items: stretch;
+      }
+      .website-btn {
+        width: 100%;
+        margin-left: 0;
+      }
+      .btn_text-pill {
+        flex: 1;
+        justify-content: center;
+        text-align: center;
+      }
+      .back-btn-text {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+      }
+    }
+
+    .step-subtext {
+      font-size: 15px;
+      color: var(--color-text-secondary);
+      font-weight: 400;
+      max-width: 560px;
+      line-height: 1.5;
+    }
+
+    /* Step Containers */
+    .step-pane {
+      display: none;
+      animation: stepFade 0.25s ease-out forwards;
+    }
+
+    .step-pane.active {
+      display: block;
+    }
+
+    @keyframes stepFade {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Selectable Options - Step 01 & Step 02 */
+    .options-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .options-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    @media (max-width: 640px) {
+      .options-grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .option-item {
+      background: #FFFFFF;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-box);
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+
+    .option-item:hover {
+      background: #F9F9F8;
+      border-color: var(--color-border-hover);
+      transform: translateY(-1px);
+    }
+
+    .option-item.selected {
+      border: 2px solid var(--color-orange);
+      background: var(--color-orange-subtle);
+      box-shadow: 0 4px 14px rgba(255, 127, 81, 0.12);
+    }
+
+    .option-item-content {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex: 1;
+    }
+
+    .option-num-badge {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: #F2F1ED;
+      color: #666666;
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.18s ease;
+    }
+
+    .option-item.selected .option-num-badge {
+      background: var(--color-orange);
+      color: #FFFFFF;
+    }
+
+    .option-text-col {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .option-title {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--color-black);
+      letter-spacing: -0.015em;
+    }
+
+    .option-desc {
+      font-size: 13px;
+      color: var(--color-text-secondary);
+      margin-top: 2px;
+    }
+
+    .option-rec-badge {
+      font-family: var(--font-hand);
+      font-size: 14px;
+      color: var(--color-orange);
+      margin-left: 8px;
+      font-weight: 600;
+    }
+
+    /* Radio Circle Indicator */
+    .radio-circle {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 1.5px solid #CCCCCC;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.18s ease;
+    }
+
+    .radio-circle-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--color-orange);
+      transform: scale(0);
+      transition: transform 0.18s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .option-item.selected .radio-circle {
+      border-color: var(--color-orange);
+    }
+
+    .option-item.selected .radio-circle-dot {
+      transform: scale(1);
+    }
+
+    /* Checkbox Box Indicator (Step 2) */
+    .checkbox-indicator {
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      border: 1.5px solid #CCCCCC;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.18s ease;
+      background: #FFFFFF;
+    }
+
+    .checkbox-indicator svg {
+      width: 12px;
+      height: 12px;
+      stroke: #FFFFFF;
+      stroke-width: 2.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      opacity: 0;
+      transform: scale(0.6);
+      transition: all 0.18s ease;
+    }
+
+    .option-item.selected .checkbox-indicator {
+      background: var(--color-orange);
+      border-color: var(--color-orange);
+    }
+
+    .option-item.selected .checkbox-indicator svg {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    /* Form Fields — Step 03 & Step 04 */
+    .field-group {
+      margin-bottom: 22px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--color-black);
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .field-label span.req {
+      color: var(--color-orange);
+      margin-left: 2px;
+    }
+
+    .field-label span.opt {
+      font-size: 12px;
+      color: var(--color-text-muted);
+      font-weight: 400;
+      margin-left: 4px;
+    }
+
+    .field-helper {
+      font-size: 12.5px;
+      color: var(--color-text-muted);
+      margin-top: 5px;
+    }
+
+    .field-helper-dynamic {
+      font-size: 12.5px;
+      color: #925C00;
+      background: #FFF8E6;
+      padding: 6px 12px;
+      border-radius: 8px;
+      margin-top: 6px;
+      display: inline-block;
+    }
+
+    .text-input, .text-area {
+      width: 100%;
+      background: #FFFFFF;
+      border: 1px solid var(--color-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 15px;
+      font-family: var(--font-body);
+      color: var(--color-black);
+      outline: none;
+      transition: all 0.18s ease;
+    }
+
+    .text-input:focus, .text-area:focus {
+      border-color: var(--color-orange);
+      box-shadow: 0 0 0 3px rgba(255, 127, 81, 0.18);
+    }
+
+    .text-input::placeholder, .text-area::placeholder {
+      color: #999999;
+    }
+
+    .text-area {
+      min-height: 96px;
+      resize: vertical;
+      line-height: 1.5;
+    }
+
+    /* Pill Selectors */
+    .pills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill-btn {
+      padding: 10px 16px;
+      border-radius: var(--radius-pill);
+      background: #FFFFFF;
+      border: 1px solid var(--color-border);
+      color: var(--color-black);
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.18s ease;
+    }
+
+    .pill-btn:hover {
+      background: #F3F3F3;
+      border-color: var(--color-border-hover);
+    }
+
+    .pill-btn.selected {
+      background: var(--color-black);
+      border-color: var(--color-black);
+      color: #FFFFFF;
+    }
+
+    /* Error Notification Banner */
+    .error-notice {
+      display: none;
+      background: #FFF2F0;
+      border: 1px solid #FFCCC7;
+      color: #CF1322;
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 12px 18px;
+      border-radius: 12px;
+      margin-bottom: 24px;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .error-notice.visible {
+      display: flex;
+    }
+
+    .error-notice svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      flex-shrink: 0;
+    }
+
+    /* Website Button Style */
+    .actions-footer {
+      margin-top: 36px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(0, 0, 0, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .back-btn-text {
+      background: transparent;
+      border: none;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--color-text-secondary);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: var(--radius-pill);
+      transition: all 0.18s ease;
+      font-family: var(--font-body);
+    }
+
+    .back-btn-text:hover {
+      color: var(--color-black);
+      background: rgba(0, 0, 0, 0.05);
+    }
+
+    /* Website Pill Button Structure */
+    .website-btn {
+      display: inline-flex;
+      align-items: center;
+      cursor: pointer;
+      text-decoration: none;
+      background: transparent;
+      border: none;
+      font-family: var(--font-body);
+      margin-left: auto;
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .website-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .website-btn:active {
+      transform: translateY(0);
+    }
+
+    .btn_arrow-circle {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--color-black);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: -10px;
+      position: relative;
+      z-index: 2;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      transition: background-color 0.2s ease;
+    }
+
+    .website-btn.btn-submit .btn_arrow-circle {
+      background: var(--color-orange);
+    }
+
+    .btn_arrow-circle svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    .btn_text-pill {
+      background: var(--color-black);
+      color: #FFFFFF;
+      padding: 14px 26px 14px 24px;
+      border-radius: var(--radius-pill);
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      transition: background-color 0.2s ease;
+    }
+
+    .website-btn.btn-submit .btn_text-pill {
+      background: var(--color-orange);
+    }
+
+    /* Success Screen */
+    .success-view {
+      display: none;
+      text-align: center;
+      padding: 24px 12px 12px;
+      animation: stepFade 0.3s ease-out forwards;
+    }
+
+    .success-view.active {
+      display: block;
+    }
+
+    .success-icon-wrap {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: var(--color-orange-subtle);
+      border: 2px solid var(--color-orange);
+      color: var(--color-orange);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+    }
+
+    .success-icon-wrap svg {
+      width: 30px;
+      height: 30px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .success-heading {
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--color-black);
+      margin-bottom: 8px;
+    }
+
+    .success-handnote {
+      font-family: var(--font-hand);
+      font-size: 22px;
+      color: #666666;
+      margin-bottom: 24px;
+      display: block;
+    }
+
+    .summary-box {
+      background: #FAF9F7;
+      border: 1px solid var(--color-border);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: left;
+      margin-bottom: 30px;
+    }
+
+    .summary-line {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+      font-size: 14px;
+    }
+
+    .summary-line:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .summary-key {
+      color: var(--color-text-muted);
+      font-weight: 500;
+    }
+
+    .summary-val {
+      color: var(--color-black);
+      font-weight: 600;
+      text-align: right;
+      max-width: 65%;
+      word-break: break-word;
+    }
+
+    .direct-actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .action-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius-pill);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .action-pill-whatsapp {
+      background: #25D366;
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(37, 211, 102, 0.3);
+    }
+
+    .action-pill-whatsapp:hover {
+      background: #20BA5A;
+      transform: translateY(-1px);
+    }
+
+    .action-pill-email {
+      background: #FFFFFF;
+      color: var(--color-black);
+      border: 1px solid var(--color-border);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    .action-pill-email:hover {
+      background: #F4F4F4;
+      border-color: var(--color-border-hover);
+      transform: translateY(-1px);
+    }
+
+    .return-site-link {
+      display: inline-block;
+      margin-top: 24px;
+      font-size: 13.5px;
+      color: var(--color-text-muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .return-site-link:hover {
+      color: var(--color-black);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Minimal Header -->
+  <header>
+    <a href="../index.html" class="nav-logo-link" aria-label="Homies Home">
+      <img src="../homies-logo.png" alt="Homies" class="nav-logo-img">
+    </a>
+    <a href="../index.html" class="nav-back-btn">
+      <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      <span>Back to website</span>
+    </a>
+  </header>
+
+  <!-- Main Container -->
+  <main>
+    <div class="enquiry-panel">
+
+      <!-- Progress Section -->
+      <div class="progress-header" id="progressHeader">
+        <div class="progress-row">
+          <span class="step-hand-note" id="stepNote">Getting started</span>
+          <span class="step-counter" id="stepCounterText">Step 01 of 04</span>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <!-- Form Container -->
+      <form id="homiesEnquiryForm" novalidate onsubmit="return false;">
+
+        <!-- Validation Error Alert -->
+        <div class="error-notice" id="errorNotice" role="alert">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <span id="errorMessage">Please complete the required fields to continue.</span>
+        </div>
+
+        <!-- ================= STEP 01 ================= -->
+        <div class="step-pane active" id="step1">
+          <div class="step-header-wrap">
+            <span class="step-section-note">Let's get acquainted</span>
+            <h1 class="step-heading">Who are you?</h1>
+            <p class="step-subtext">Select who you're reaching out as so we can adapt our services and approach to your exact goals.</p>
+          </div>
+
+          <div class="options-stack">
+            <div class="option-item" data-val="Engineering Student" onclick="selectStep1(this)">
+              <div class="option-item-content">
+                <div class="option-num-badge">01</div>
+                <div class="option-text-col">
+                  <div class="option-title">Engineering Student</div>
+                  <div class="option-desc">Final-year IEEE projects, AI/ML models, IoT hardware & mentorship</div>
+                </div>
+              </div>
+              <div class="radio-circle"><div class="radio-circle-dot"></div></div>
+            </div>
+
+            <div class="option-item" data-val="College or University" onclick="selectStep1(this)">
+              <div class="option-item-content">
+                <div class="option-num-badge">02</div>
+                <div class="option-text-col">
+                  <div class="option-title">College or University</div>
+                  <div class="option-desc">Hands-on student workshops, hackathon partnerships & technical labs</div>
+                </div>
+              </div>
+              <div class="radio-circle"><div class="radio-circle-dot"></div></div>
+            </div>
+
+            <div class="option-item" data-val="EdTech Institute" onclick="selectStep1(this)">
+              <div class="option-item-content">
+                <div class="option-num-badge">03</div>
+                <div class="option-text-col">
+                  <div class="option-title">EdTech Institute</div>
+                  <div class="option-desc">Practical curriculum programs, internship cohorts & tech training</div>
+                </div>
+              </div>
+              <div class="radio-circle"><div class="radio-circle-dot"></div></div>
+            </div>
+
+            <div class="option-item" data-val="Startup or Business" onclick="selectStep1(this)">
+              <div class="option-item-content">
+                <div class="option-num-badge">04</div>
+                <div class="option-text-col">
+                  <div class="option-title">Startup or Business</div>
+                  <div class="option-desc">Custom web apps, design, full-stack engineering & AI integrations</div>
+                </div>
+              </div>
+              <div class="radio-circle"><div class="radio-circle-dot"></div></div>
+            </div>
+
+            <div class="option-item" data-val="Individual / Other" onclick="selectStep1(this)">
+              <div class="option-item-content">
+                <div class="option-num-badge">05</div>
+                <div class="option-text-col">
+                  <div class="option-title">Individual / Other</div>
+                  <div class="option-desc">Independent creators, researchers & specialized custom builds</div>
+                </div>
+              </div>
+              <div class="radio-circle"><div class="radio-circle-dot"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= STEP 02 ================= -->
+        <div class="step-pane" id="step2">
+          <div class="step-header-wrap">
+            <span class="step-section-note">Services & capabilities</span>
+            <h1 class="step-heading">What are you looking for?</h1>
+            <p class="step-subtext" id="step2Subtitle">Choose the services and deliverables you need. Select all that apply.</p>
+          </div>
+
+          <div class="options-grid-2" id="servicesGrid">
+            <!-- Dynamically populated or rendered -->
+            <div class="option-item" data-service="Website Design & Development" onclick="toggleService(this)">
+              <div class="option-item-content">
+                <div class="option-text-col">
+                  <div class="option-title">Website Design & Development</div>
+                  <div class="option-desc">Modern, responsive, high-speed sites</div>
+                </div>
+              </div>
+              <div class="checkbox-indicator"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            </div>
+
+            <div class="option-item" data-service="UI/UX Design" onclick="toggleService(this)">
+              <div class="option-item-content">
+                <div class="option-text-col">
+                  <div class="option-title">UI/UX Design</div>
+                  <div class="option-desc">User research, wireframing & prototypes</div>
+                </div>
+              </div>
+              <div class="checkbox-indicator"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            </div>
+
+            <div class="option-item" data-service="Custom Web Applications" onclick="toggleService(this)">
+              <div class="option-item-content">
+                <div class="option-text-col">
+                  <div class="option-title">Custom Web Applications</div>
+                  <div class="option-desc">Scalable platforms, SaaS & portals</div>
+                </div>
+              </div>
+              <div class="checkbox-indicator"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            </div>
+
+            <div class="option-item" data-service="AI & Machine Learning Solutions" onclick="toggleService(this)">
+              <div class="option-item-content">
+                <div class="option-text-col">
+                  <div class="option-title">AI & Machine Learning Solutions</div>
+                  <div class="option-desc">LLMs, vision models & intelligent agents</div>
+                </div>
+              </div>
+              <div class="checkbox-indicator"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            </div>
+
+            <div class="option-item" data-service="Software & Hardware Projects" onclick="toggleService(this)">
+              <div class="option-item-content">
+                <div class="option-text-col">
+                  <div class="option-title">Software & Hardware Projects</div>
+                  <div class="option-desc">Embedded boards, IoT sensors & robotics</div>
+                </div>
+              </div>
+              <div class="checkbox-indicator"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            </div>
+
+            <div class="option-item" data-service="Student Projects & Mentorship" onclick="toggleService(this)">
+              <div class="option-item-content">
+                <div class="option-text-col">
+                  <div class="option-title">Student Projects & Mentorship</div>
+                  <div class="option-desc">End-to-end guidance & IEEE standards</div>
+                </div>
+              </div>
+              <div class="checkbox-indicator"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            </div>
+
+            <div class="option-item" data-service="Hackathons & Workshops" onclick="toggleService(this)">
+              <div class="option-item-content">
+                <div class="option-text-col">
+                  <div class="option-title">Hackathons & Workshops</div>
+                  <div class="option-desc">Interactive bootcamps & mentored builds</div>
+                </div>
+              </div>
+              <div class="checkbox-indicator"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            </div>
+
+            <div class="option-item" data-service="Training & Internship Programs" onclick="toggleService(this)">
+              <div class="option-item-content">
+                <div class="option-text-col">
+                  <div class="option-title">Training & Internship Programs</div>
+                  <div class="option-desc">Practical industry-ready skill courses</div>
+                </div>
+              </div>
+              <div class="checkbox-indicator"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            </div>
+
+            <div class="option-item" data-service="Other / Custom Requirements" onclick="toggleService(this)" style="grid-column: 1 / -1;">
+              <div class="option-item-content">
+                <div class="option-text-col">
+                  <div class="option-title">Other / Custom Requirements</div>
+                  <div class="option-desc">Consulting, technical audits, custom APIs & specialized tasks</div>
+                </div>
+              </div>
+              <div class="checkbox-indicator"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= STEP 03 ================= -->
+        <div class="step-pane" id="step3">
+          <div class="step-header-wrap">
+            <span class="step-section-note">Project details</span>
+            <h1 class="step-heading">Tell us about your project</h1>
+            <p class="step-subtext">Share your requirements and goals so we can calculate an accurate timeline and proposal.</p>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="projectName">
+              Project Name or Idea <span class="req">*</span>
+            </label>
+            <input type="text" id="projectName" class="text-input" placeholder="e.g. AI-Powered Assistant, College Robotics Platform, E-Commerce Website">
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="projectDescription">
+              Brief Description of Requirements <span class="req">*</span>
+            </label>
+            <textarea id="projectDescription" class="text-area" placeholder="Describe what you want to build, the key features needed, and your expected outcome..."></textarea>
+            <div id="dynamicProjectHint" class="field-helper-dynamic" style="display: none;"></div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label">
+              Expected Deadline <span class="req">*</span>
+            </label>
+            <div class="pills-wrap" id="deadlinePills">
+              <div class="pill-btn" data-val="Urgent (Within 2 weeks)" onclick="selectDeadline(this)">Urgent (&lt; 2 weeks)</div>
+              <div class="pill-btn" data-val="1 Month" onclick="selectDeadline(this)">1 Month</div>
+              <div class="pill-btn" data-val="2 - 3 Months" onclick="selectDeadline(this)">2 - 3 Months</div>
+              <div class="pill-btn" data-val="Flexible" onclick="selectDeadline(this)">Flexible</div>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label">
+              Approximate Budget <span class="opt">(Optional)</span>
+            </label>
+            <div class="pills-wrap" id="budgetPills">
+              <div class="pill-btn" data-val="Flexible / Discuss" onclick="selectBudget(this)">Flexible / Discuss</div>
+              <div class="pill-btn" data-val="Under ₹25k" onclick="selectBudget(this)">&lt; ₹25,000</div>
+              <div class="pill-btn" data-val="₹25k - ₹50k" onclick="selectBudget(this)">₹25k - ₹50k</div>
+              <div class="pill-btn" data-val="₹50k - ₹1 Lakh" onclick="selectBudget(this)">₹50k - ₹1 Lakh</div>
+              <div class="pill-btn" data-val="₹1 Lakh+" onclick="selectBudget(this)">₹1 Lakh+</div>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="additionalInfo">
+              Additional Information <span class="opt">(Optional)</span>
+            </label>
+            <textarea id="additionalInfo" class="text-area" style="min-height: 72px;" placeholder="Reference websites, GitHub repositories, specific tech stack preferences, or notes..."></textarea>
+          </div>
+        </div>
+
+        <!-- ================= STEP 04 ================= -->
+        <div class="step-pane" id="step4">
+          <div class="step-header-wrap">
+            <span class="step-section-note">Almost there</span>
+            <h1 class="step-heading">Let's make something happen.</h1>
+            <p class="step-subtext">Where should we deliver your project plan, custom quote, and next steps?</p>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="fullName">
+              Full Name <span class="req">*</span>
+            </label>
+            <input type="text" id="fullName" class="text-input" placeholder="Your name" autocomplete="name">
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="emailAddress">
+              Email Address <span class="req">*</span>
+            </label>
+            <input type="email" id="emailAddress" class="text-input" placeholder="name@example.com" autocomplete="email">
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="phoneNumber">
+              WhatsApp / Mobile Number <span class="req">*</span>
+            </label>
+            <input type="tel" id="phoneNumber" class="text-input" placeholder="+91 74166 36417" autocomplete="tel">
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="institutionName">
+              Company, College or Institution <span class="opt">(Optional)</span>
+            </label>
+            <input type="text" id="institutionName" class="text-input" placeholder="e.g. ABC College of Engineering, Startup Name">
+          </div>
+        </div>
+
+        <!-- Navigation Actions Footer -->
+        <div class="actions-footer">
+          <button type="button" class="back-btn-text" id="btnBack" onclick="goBack()" style="visibility: hidden;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            <span>Back</span>
+          </button>
+
+          <button type="button" class="website-btn" id="btnNext" onclick="handleNext()">
+            <div class="btn_arrow-circle">
+              <svg viewBox="0 0 11 11">
+                <path d="M6.82353 2.1L-0.00146866 8.946L1.57353 10.521L8.41953 3.654V9.24H10.5195V0H1.27953V2.1H6.82353Z"></path>
+              </svg>
+            </div>
+            <div class="btn_text-pill">
+              <span id="btnNextLabel">Continue</span>
+            </div>
+          </button>
+        </div>
+
+      </form>
+
+      <!-- ================= SUCCESS CONFIRMATION ================= -->
+      <div class="success-view" id="successView">
+        <div class="success-icon-wrap">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+
+        <h2 class="success-heading">Enquiry Received!</h2>
+        <span class="success-handnote">Let's make something happen.</span>
+
+        <p id="successNoticeText" style="font-size: 15px; color: #444; max-width: 520px; margin: 0 auto 28px; line-height: 1.5;">
+          Thank you! We've received your project details and our team is already reviewing them. We will reach out shortly.
+        </p>
+
+        <div class="summary-box">
+          <div class="summary-line">
+            <span class="summary-key">Client:</span>
+            <span class="summary-val" id="sumWho">Engineering Student</span>
+          </div>
+          <div class="summary-line">
+            <span class="summary-key">Services:</span>
+            <span class="summary-val" id="sumServices">AI & Machine Learning Solutions</span>
+          </div>
+          <div class="summary-line">
+            <span class="summary-key">Project:</span>
+            <span class="summary-val" id="sumProject">Custom Project</span>
+          </div>
+          <div class="summary-line">
+            <span class="summary-key">Timeline:</span>
+            <span class="summary-val" id="sumDeadline">1 Month</span>
+          </div>
+          <div class="summary-line">
+            <span class="summary-key">Contact:</span>
+            <span class="summary-val" id="sumContact">name@example.com</span>
+          </div>
+        </div>
+
+        <div class="direct-actions-row">
+          <a href="#" id="waActionBtn" target="_blank" rel="noopener noreferrer" class="action-pill-btn action-pill-whatsapp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+            </svg>
+            <span>Message on WhatsApp (+91 7416636417)</span>
+          </a>
+
+          <a href="#" id="emailActionBtn" class="action-pill-btn action-pill-email">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>Email info@homiesstudio.com</span>
+          </a>
+        </div>
+
+        <div>
+          <a href="../index.html" class="return-site-link">← Return to Homies Homepage</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script>
+    /**
+     * Homies Project Enquiry Logic
+     * Configured for light brand aesthetic, adaptive audience choices, and Google Form submission.
+     */
+    const HOMIES_CONFIG = {
+      whatsappNumber: "917416636417",
+      officialEmail: "info@homiesstudio.com",
+
+      // Official Google Form endpoint:
+      // Replace with form action URL when ready:
+      // e.g. "https://docs.google.com/forms/u/0/d/e/1FAIpQLSc.../formResponse"
+      googleFormActionUrl: "",
+
+      entryIds: {
+        whoAreYou: "entry.1000001",
+        services: "entry.1000002",
+        projectName: "entry.1000003",
+        projectDescription: "entry.1000004",
+        deadline: "entry.1000005",
+        budget: "entry.1000006",
+        additionalInfo: "entry.1000007",
+        fullName: "entry.1000008",
+        email: "entry.1000009",
+        phone: "entry.1000010",
+        institution: "entry.1000011"
+      }
+    };
+
+    let currentStep = 1;
+    const enquiryData = {
+      whoAreYou: "",
+      services: [],
+      projectName: "",
+      projectDescription: "",
+      deadline: "",
+      budget: "",
+      additionalInfo: "",
+      fullName: "",
+      email: "",
+      phone: "",
+      institution: ""
+    };
+
+    const stepNotes = [
+      "Getting started",
+      "Your requirements",
+      "Project scope",
+      "Next steps"
+    ];
+
+    document.addEventListener("DOMContentLoaded", () => {
+      // Support test step URL parameter (?step=1|2|3|4|success)
+      const params = new URLSearchParams(window.location.search);
+      const stepParam = params.get("step");
+      if (stepParam) {
+        if (stepParam === "2") {
+          enquiryData.whoAreYou = "Engineering Student";
+          const el = document.querySelector('#step1 .option-item[data-val="Engineering Student"]');
+          if (el) el.classList.add("selected");
+          currentStep = 2;
+          adaptStep2ForAudience();
+        } else if (stepParam === "3") {
+          enquiryData.whoAreYou = "Engineering Student";
+          enquiryData.services = ["Student Projects & Mentorship", "AI & Machine Learning Solutions"];
+          const el1 = document.querySelector('#step1 .option-item[data-val="Engineering Student"]');
+          if (el1) el1.classList.add("selected");
+          document.querySelectorAll('#step2 .option-item').forEach(c => {
+            if (enquiryData.services.includes(c.getAttribute("data-service"))) c.classList.add("selected");
+          });
+          currentStep = 3;
+          adaptStep3ForAudience();
+        } else if (stepParam === "4") {
+          enquiryData.whoAreYou = "Startup or Business";
+          enquiryData.services = ["Website Design & Development", "UI/UX Design"];
+          enquiryData.projectName = "Brand Redesign & Web App";
+          enquiryData.projectDescription = "Need a high-performance, modern web application and design system.";
+          enquiryData.deadline = "1 Month";
+          enquiryData.budget = "₹50k - ₹1 Lakh";
+          document.getElementById("projectName").value = enquiryData.projectName;
+          document.getElementById("projectDescription").value = enquiryData.projectDescription;
+          const deadEl = document.querySelector('#deadlinePills .pill-btn[data-val="1 Month"]');
+          if (deadEl) deadEl.classList.add("selected");
+          const budEl = document.querySelector('#budgetPills .pill-btn[data-val="₹50k - ₹1 Lakh"]');
+          if (budEl) budEl.classList.add("selected");
+          currentStep = 4;
+        } else if (stepParam === "success") {
+          enquiryData.whoAreYou = "Startup or Business";
+          enquiryData.services = ["Website Design & Development", "UI/UX Design"];
+          enquiryData.projectName = "Brand Redesign";
+          enquiryData.deadline = "1 Month";
+          enquiryData.fullName = "Rajesh Sharma";
+          enquiryData.email = "rajesh@innovate.com";
+          enquiryData.phone = "+91 7416636417";
+          showSuccessConfirmation(true);
+          return;
+        }
+      }
+      updateUI();
+    });
+
+    // Step 01 Selection
+    function selectStep1(el) {
+      document.querySelectorAll("#step1 .option-item").forEach(c => c.classList.remove("selected"));
+      el.classList.add("selected");
+      enquiryData.whoAreYou = el.getAttribute("data-val");
+      hideError();
+      adaptStep2ForAudience();
+    }
+
+    // Adapt Step 02 based on Step 01 selection
+    function adaptStep2ForAudience() {
+      const subtitle = document.getElementById("step2Subtitle");
+      const grid = document.getElementById("servicesGrid");
+
+      // Clear existing badges
+      document.querySelectorAll(".option-rec-badge").forEach(b => b.remove());
+
+      if (enquiryData.whoAreYou === "Engineering Student") {
+        if (subtitle) subtitle.textContent = "Select your project domains, mentorship, or workshop requirements.";
+        addRecBadge("Student Projects & Mentorship", "Recommended");
+        addRecBadge("AI & Machine Learning Solutions", "Popular");
+        addRecBadge("Software & Hardware Projects", "Popular");
+      } else if (enquiryData.whoAreYou === "College or University") {
+        if (subtitle) subtitle.textContent = "Select programs, hackathons, or curriculum modules for your department.";
+        addRecBadge("Hackathons & Workshops", "Recommended");
+        addRecBadge("Training & Internship Programs", "Popular");
+      } else if (enquiryData.whoAreYou === "EdTech Institute") {
+        if (subtitle) subtitle.textContent = "Select training programs, technical modules, or platform capabilities.";
+        addRecBadge("Training & Internship Programs", "Recommended");
+        addRecBadge("Hackathons & Workshops", "Popular");
+      } else if (enquiryData.whoAreYou === "Startup or Business") {
+        if (subtitle) subtitle.textContent = "Choose your required design, development, and AI engineering services.";
+        addRecBadge("Website Design & Development", "Popular");
+        addRecBadge("Custom Web Applications", "Recommended");
+      }
+    }
+
+    function addRecBadge(serviceName, badgeText) {
+      const card = document.querySelector(`#step2 .option-item[data-service="${serviceName}"]`);
+      if (card && !card.querySelector(".option-rec-badge")) {
+        const badge = document.createElement("span");
+        badge.className = "option-rec-badge";
+        badge.textContent = `★ ${badgeText}`;
+        const titleEl = card.querySelector(".option-title");
+        if (titleEl) titleEl.appendChild(badge);
+      }
+    }
+
+    // Step 02 Multi-select toggle
+    function toggleService(el) {
+      el.classList.toggle("selected");
+      const service = el.getAttribute("data-service");
+      if (el.classList.contains("selected")) {
+        if (!enquiryData.services.includes(service)) {
+          enquiryData.services.push(service);
+        }
+      } else {
+        enquiryData.services = enquiryData.services.filter(s => s !== service);
+      }
+      hideError();
+    }
+
+    // Step 03 Adaptations
+    function adaptStep3ForAudience() {
+      const hint = document.getElementById("dynamicProjectHint");
+      if (!hint) return;
+
+      if (enquiryData.whoAreYou === "Engineering Student") {
+        hint.style.display = "inline-block";
+        hint.textContent = "Tip: Mention your branch (CSE, ECE, AI, etc.), project domain, or IEEE paper if applicable.";
+      } else if (enquiryData.whoAreYou === "College or University") {
+        hint.style.display = "inline-block";
+        hint.textContent = "Tip: Mention estimated student batch size, preferred dates, or target department.";
+      } else if (enquiryData.whoAreYou === "Startup or Business") {
+        hint.style.display = "inline-block";
+        hint.textContent = "Tip: Mention your core business goals, target audience, and any existing tools.";
+      } else {
+        hint.style.display = "none";
+      }
+    }
+
+    // Step 03 Pill Handlers
+    function selectDeadline(el) {
+      document.querySelectorAll("#deadlinePills .pill-btn").forEach(p => p.classList.remove("selected"));
+      el.classList.add("selected");
+      enquiryData.deadline = el.getAttribute("data-val");
+      hideError();
+    }
+
+    function selectBudget(el) {
+      document.querySelectorAll("#budgetPills .pill-btn").forEach(p => p.classList.remove("selected"));
+      el.classList.add("selected");
+      enquiryData.budget = el.getAttribute("data-val");
+    }
+
+    // Validation
+    function validateStep() {
+      hideError();
+
+      if (currentStep === 1) {
+        if (!enquiryData.whoAreYou) {
+          showError("Please select who you are reaching out as.");
+          return false;
+        }
+      } else if (currentStep === 2) {
+        if (enquiryData.services.length === 0) {
+          showError("Please select at least one service or requirement.");
+          return false;
+        }
+      } else if (currentStep === 3) {
+        enquiryData.projectName = document.getElementById("projectName").value.trim();
+        enquiryData.projectDescription = document.getElementById("projectDescription").value.trim();
+        enquiryData.additionalInfo = document.getElementById("additionalInfo").value.trim();
+
+        if (!enquiryData.projectName) {
+          showError("Please enter your project name or idea.");
+          document.getElementById("projectName").focus();
+          return false;
+        }
+        if (!enquiryData.projectDescription) {
+          showError("Please provide a brief description of your requirements.");
+          document.getElementById("projectDescription").focus();
+          return false;
+        }
+        if (!enquiryData.deadline) {
+          showError("Please select your expected project deadline.");
+          return false;
+        }
+      } else if (currentStep === 4) {
+        enquiryData.fullName = document.getElementById("fullName").value.trim();
+        enquiryData.email = document.getElementById("emailAddress").value.trim();
+        enquiryData.phone = document.getElementById("phoneNumber").value.trim();
+        enquiryData.institution = document.getElementById("institutionName").value.trim();
+
+        if (!enquiryData.fullName) {
+          showError("Please enter your full name.");
+          document.getElementById("fullName").focus();
+          return false;
+        }
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!enquiryData.email || !emailRegex.test(enquiryData.email)) {
+          showError("Please enter a valid email address.");
+          document.getElementById("emailAddress").focus();
+          return false;
+        }
+        if (!enquiryData.phone || enquiryData.phone.length < 7) {
+          showError("Please enter a valid WhatsApp or mobile number.");
+          document.getElementById("phoneNumber").focus();
+          return false;
+        }
+      }
+      return true;
+    }
+
+    // Navigation
+    function handleNext() {
+      if (!validateStep()) return;
+
+      if (currentStep < 4) {
+        currentStep++;
+        if (currentStep === 3) adaptStep3ForAudience();
+        updateUI();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else {
+        submitEnquiry();
+      }
+    }
+
+    function goBack() {
+      if (currentStep > 1) {
+        currentStep--;
+        hideError();
+        updateUI();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    }
+
+    function updateUI() {
+      // Step Panes
+      for (let i = 1; i <= 4; i++) {
+        const pane = document.getElementById(`step${i}`);
+        if (pane) pane.classList.toggle("active", i === currentStep);
+      }
+
+      // Progress bar & text
+      const noteEl = document.getElementById("stepNote");
+      const counterEl = document.getElementById("stepCounterText");
+      const fillEl = document.getElementById("progressFill");
+
+      if (noteEl) noteEl.textContent = stepNotes[currentStep - 1];
+      if (counterEl) counterEl.textContent = `Step 0${currentStep} of 04`;
+      if (fillEl) fillEl.style.width = `${(currentStep / 4) * 100}%`;
+
+      // Back Button
+      const btnBack = document.getElementById("btnBack");
+      if (btnBack) btnBack.style.visibility = currentStep > 1 ? "visible" : "hidden";
+
+      // Next / Send Button
+      const btnNext = document.getElementById("btnNext");
+      const btnLabel = document.getElementById("btnNextLabel");
+      if (currentStep === 4) {
+        if (btnLabel) btnLabel.textContent = "Send Enquiry";
+        if (btnNext) btnNext.classList.add("btn-submit");
+      } else {
+        if (btnLabel) btnLabel.textContent = "Continue";
+        if (btnNext) btnNext.classList.remove("btn-submit");
+      }
+    }
+
+    function showError(msg) {
+      const banner = document.getElementById("errorNotice");
+      const text = document.getElementById("errorMessage");
+      if (banner && text) {
+        text.textContent = msg;
+        banner.classList.add("visible");
+        banner.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }
+
+    function hideError() {
+      const banner = document.getElementById("errorNotice");
+      if (banner) banner.classList.remove("visible");
+    }
+
+    // Submission Handler
+    async function submitEnquiry() {
+      const btnNext = document.getElementById("btnNext");
+      const btnLabel = document.getElementById("btnNextLabel");
+
+      if (btnNext) {
+        btnNext.disabled = true;
+        btnNext.style.opacity = "0.7";
+      }
+      if (btnLabel) btnLabel.textContent = "Sending...";
+
+      let googleFormSubmitted = false;
+
+      // Submit to Google Form if action URL is configured
+      if (HOMIES_CONFIG.googleFormActionUrl && HOMIES_CONFIG.googleFormActionUrl.trim() !== "") {
+        try {
+          const body = new URLSearchParams();
+          body.append(HOMIES_CONFIG.entryIds.whoAreYou, enquiryData.whoAreYou);
+          body.append(HOMIES_CONFIG.entryIds.services, enquiryData.services.join(", "));
+          body.append(HOMIES_CONFIG.entryIds.projectName, enquiryData.projectName);
+          body.append(HOMIES_CONFIG.entryIds.projectDescription, enquiryData.projectDescription);
+          body.append(HOMIES_CONFIG.entryIds.deadline, enquiryData.deadline);
+          body.append(HOMIES_CONFIG.entryIds.budget, enquiryData.budget || "N/A");
+          body.append(HOMIES_CONFIG.entryIds.additionalInfo, enquiryData.additionalInfo || "N/A");
+          body.append(HOMIES_CONFIG.entryIds.fullName, enquiryData.fullName);
+          body.append(HOMIES_CONFIG.entryIds.email, enquiryData.email);
+          body.append(HOMIES_CONFIG.entryIds.phone, enquiryData.phone);
+          body.append(HOMIES_CONFIG.entryIds.institution, enquiryData.institution || "N/A");
+
+          await fetch(HOMIES_CONFIG.googleFormActionUrl, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/x-www-form-urlencoded" },
+            body: body.toString()
+          });
+          googleFormSubmitted = true;
+        } catch (err) {
+          console.error("Google Form submission error:", err);
+          showError("Google Form submission could not be completed. Please message our team directly via WhatsApp (+91 7416636417) or Email (info@homiesstudio.com).");
+          if (btnNext) {
+            btnNext.disabled = false;
+            btnNext.style.opacity = "1";
+          }
+          if (btnLabel) btnLabel.textContent = "Send Enquiry";
+          return;
+        }
+      }
+
+      showSuccessConfirmation(googleFormSubmitted);
+    }
+
+    function showSuccessConfirmation(isFormSubmitted) {
+      document.getElementById("progressHeader").style.display = "none";
+      document.getElementById("homiesEnquiryForm").style.display = "none";
+
+      const success = document.getElementById("successView");
+      success.classList.add("active");
+
+      // Update Summary Info
+      document.getElementById("sumWho").textContent = enquiryData.whoAreYou || "N/A";
+      document.getElementById("sumServices").textContent = enquiryData.services.join(", ") || "N/A";
+      document.getElementById("sumProject").textContent = enquiryData.projectName || "Custom Project";
+      document.getElementById("sumDeadline").textContent = enquiryData.deadline || "Flexible";
+      document.getElementById("sumContact").textContent = `${enquiryData.fullName} (${enquiryData.phone})`;
+
+      const noticeText = document.getElementById("successNoticeText");
+      if (noticeText) {
+        if (HOMIES_CONFIG.googleFormActionUrl && isFormSubmitted) {
+          noticeText.textContent = `Thank you, ${enquiryData.fullName}! Your enquiry has been received via our Google Form. You can also connect directly via WhatsApp or Email below.`;
+        } else {
+          noticeText.textContent = `Thank you, ${enquiryData.fullName}! Your enquiry summary has been prepared. Tap below to send it directly to our team via WhatsApp (+91 7416636417) or Email.`;
+        }
+      }
+
+      // Prepare WhatsApp message
+      const waText = encodeURIComponent(
+        `*HOMIES PROJECT ENQUIRY*\n\n` +
+        `*Name:* ${enquiryData.fullName}\n` +
+        `*Contact:* ${enquiryData.phone} | ${enquiryData.email}\n` +
+        (enquiryData.institution ? `*Institution/Company:* ${enquiryData.institution}\n` : ``) +
+        `*Client Type:* ${enquiryData.whoAreYou}\n` +
+        `*Services Needed:* ${enquiryData.services.join(", ")}\n` +
+        `*Project Name:* ${enquiryData.projectName}\n` +
+        `*Description:* ${enquiryData.projectDescription}\n` +
+        `*Expected Deadline:* ${enquiryData.deadline}\n` +
+        (enquiryData.budget ? `*Budget:* ${enquiryData.budget}\n` : ``) +
+        (enquiryData.additionalInfo ? `*Notes:* ${enquiryData.additionalInfo}\n` : ``) +
+        `\nLooking forward to hearing from Homies!`
+      );
+      const waBtn = document.getElementById("waActionBtn");
+      if (waBtn) {
+        waBtn.href = `https://wa.me/${HOMIES_CONFIG.whatsappNumber}?text=${waText}`;
+      }
+
+      // Prepare Email mailto
+      const emailSubject = encodeURIComponent(`Project Enquiry: ${enquiryData.projectName} - ${enquiryData.fullName}`);
+      const emailBody = encodeURIComponent(
+        `Hi Homies Team,\n\n` +
+        `Name: ${enquiryData.fullName}\n` +
+        `Email: ${enquiryData.email}\n` +
+        `WhatsApp/Phone: ${enquiryData.phone}\n` +
+        (enquiryData.institution ? `Company/Institution: ${enquiryData.institution}\n` : ``) +
+        `Category: ${enquiryData.whoAreYou}\n` +
+        `Services: ${enquiryData.services.join(", ")}\n` +
+        `Project: ${enquiryData.projectName}\n` +
+        `Requirements: ${enquiryData.projectDescription}\n` +
+        `Deadline: ${enquiryData.deadline}\n` +
+        (enquiryData.budget ? `Budget: ${enquiryData.budget}\n` : ``) +
+        (enquiryData.additionalInfo ? `Additional Info: ${enquiryData.additionalInfo}\n` : ``) +
+        `\nLooking forward to your proposal!`
+      );
+      const emailBtn = document.getElementById("emailActionBtn");
+      if (emailBtn) {
+        emailBtn.href = `mailto:${HOMIES_CONFIG.officialEmail}?subject=${emailSubject}&body=${emailBody}`;
+      }
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  </script>
+</body>
+</html>
