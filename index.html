@@ -2,6 +2,59 @@
 <html lang="en" class="is-loading">
 
 <head>
+  <script>
+    (function() {
+      const origFill = CanvasRenderingContext2D.prototype.fillText;
+      CanvasRenderingContext2D.prototype.fillText = function(text, x, y, maxWidth) {
+        if (typeof text === 'string') {
+          if (text === 'Custom Quote' || text === 'Custom Retainer') {
+            const cw = this.canvas.width;
+            const ch = this.canvas.height;
+            const r = cw / 535;
+            this.save();
+            this.textAlign = 'left';
+            this.textBaseline = 'alphabetic';
+            const fontSize = Math.round(54 * r);
+            this.font = '600 ' + fontSize + 'px "Roobert", -apple-system, BlinkMacSystemFont, sans-serif';
+            this.letterSpacing = (-0.02 * fontSize) + 'px';
+            origFill.call(this, text, 40 * r, ch - (125 * r));
+            this.restore();
+            return;
+          }
+          if (text.includes('Every project is different') || text.includes('Flexible ongoing support')) {
+            const cw = this.canvas.width;
+            const ch = this.canvas.height;
+            const r = cw / 535;
+            this.save();
+            this.textAlign = 'left';
+            this.textBaseline = 'top';
+            this.globalAlpha = 0.65;
+            const fontSize = Math.round(18 * r);
+            this.font = '400 ' + fontSize + 'px "Roobert", -apple-system, BlinkMacSystemFont, sans-serif';
+            const maxW = cw - (80 * r);
+            const words = text.split(' ');
+            let line = '';
+            let lineY = ch - (95 * r);
+            const lineHeight = Math.round(25 * r);
+            for (let n = 0; n < words.length; n++) {
+              const testLine = line + words[n] + ' ';
+              if (this.measureText(testLine).width > maxW && n > 0) {
+                origFill.call(this, line.trim(), 40 * r, lineY);
+                line = words[n] + ' ';
+                lineY += lineHeight;
+              } else {
+                line = testLine;
+              }
+            }
+            origFill.call(this, line.trim(), 40 * r, lineY);
+            this.restore();
+            return;
+          }
+        }
+        return origFill.apply(this, arguments);
+      };
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -3354,29 +3407,42 @@
     }
 
     .pricing_amount {
-      font-size: calc(164 * var(--spacing));
+      font-size: clamp(38px, calc(68 * var(--spacing)), 74px);
       letter-spacing: -.02em;
-      font-variation-settings: "wght" 500;
-      line-height: .9
+      font-variation-settings: "wght" 600;
+      line-height: 1.05;
     }
 
     @media screen and (width<=479px) {
       .pricing_amount {
-        font-size: calc(120 * var(--spacing))
+        font-size: clamp(32px, calc(46 * var(--spacing)), 48px);
       }
     }
 
-    .pricing_period,
-    .pricing_note {
+    .pricing_period {
       font-size: calc(28 * var(--spacing));
       letter-spacing: -.02em;
       font-variation-settings: "wght" 600;
       white-space: nowrap;
-      line-height: .9
+      line-height: .9;
     }
 
     .pricing_note {
-      opacity: .3
+      font-size: clamp(15px, calc(18 * var(--spacing)), 20px);
+      letter-spacing: -.01em;
+      font-variation-settings: "wght" 400;
+      white-space: normal;
+      line-height: 1.4;
+      opacity: .7;
+      text-align: left;
+    }
+
+    .pricing.is-yearly [data-plan-list="monthly"] {
+      display: none !important;
+    }
+
+    .pricing:not(.is-yearly) [data-plan-list="yearly"] {
+      display: none !important;
     }
 
     .pricing_cta {
@@ -11595,7 +11661,7 @@
       </div>
     </section>
     <section id="pricing" class="pricing relative z-3 py-section s:py-80" data-pricing
-      data-pricing-plans="{&quot;monthly&quot;:{&quot;title&quot;:&quot;Monthly plan&quot;,&quot;amount&quot;:&quot;$12&quot;,&quot;period&quot;:&quot;/ month&quot;,&quot;note&quot;:&quot;&quot;,&quot;color&quot;:&quot;#c4f041&quot;},&quot;yearly&quot;:{&quot;title&quot;:&quot;Yearly plan&quot;,&quot;amount&quot;:&quot;$10&quot;,&quot;period&quot;:&quot;/ month&quot;,&quot;note&quot;:&quot;billed $120 yearly&quot;,&quot;color&quot;:&quot;#bce6fa&quot;}}">
+      data-pricing-plans="{&quot;monthly&quot;:{&quot;title&quot;:&quot;Project Based&quot;,&quot;amount&quot;:&quot;Custom Quote&quot;,&quot;period&quot;:&quot;&quot;,&quot;note&quot;:&quot;Every project is different. Your quote is based on your goals, requirements, features, and project timeline.&quot;,&quot;color&quot;:&quot;#c4f041&quot;},&quot;yearly&quot;:{&quot;title&quot;:&quot;Ongoing Support&quot;,&quot;amount&quot;:&quot;Custom Retainer&quot;,&quot;period&quot;:&quot;&quot;,&quot;note&quot;:&quot;Flexible ongoing support tailored to your website, business needs, and future improvements.&quot;,&quot;color&quot;:&quot;#bce6fa&quot;}}">
       <canvas class="pricing_canvas pointer-events-none fixed inset-0 z-10" data-pricing-canvas
         aria-hidden="true"></canvas><canvas class="pricing_canvas pointer-events-none absolute top-0 left-0 z-10"
         data-pricing-stage aria-hidden="true"></canvas>
@@ -11603,12 +11669,12 @@
         <div class="flex flex-col items-center gap-74 text-center l:gap-40 s:gap-24">
           <h2 class="h2 pricing_title max-w-691 l:max-w-480 s:max-w-300">One Plan. Everything included.</h2>
           <div class="pricing_toggle flex items-center gap-18 s:gap-10"><button class="pricing_option is-active"
-              type="button" data-plan="monthly">Monthly</button><button
+              type="button" data-plan="monthly">Project Based</button><button
               class="pricing_switch relative h-40 w-85 rounded-20 border border-black s:h-28 s:w-60 s:rounded-14"
-              type="button" role="switch" aria-checked="false" aria-label="Bill yearly" data-switch><span
+              type="button" role="switch" aria-checked="false" aria-label="Ongoing Support" data-switch><span
                 class="pricing_knob absolute top-3 left-3 size-32 rounded-full bg-black s:top-2 s:left-2 s:size-22"></span></button><button
-              class="pricing_option" type="button" data-plan="yearly">Yearly</button><span
-              class="pricing_save text-note font-hand whitespace-nowrap">Save 17%</span></div>
+              class="pricing_option" type="button" data-plan="yearly">Ongoing Support</button><span
+              class="pricing_save text-note font-hand whitespace-nowrap">Built Around Your Needs</span></div>
         </div>
         <div class="mx-auto mt-40 w-1070 l:mt-32 l:w-full">
           <div class="pricing_cards flex l:flex-col l:gap-10">
@@ -11616,61 +11682,80 @@
               style="--sheet: #c4f041; --sheet-next: #bce6fa">
               <div class="pricing_price absolute inset-0 flex flex-col justify-between p-40 s:p-24 is-active"
                 data-plan-price="monthly" aria-hidden="false">
-                <p class="pricing_card-title">Monthly plan</p>
-                <div class="flex flex-col items-start">
-                  <p class="flex items-end gap-4"><span class="pricing_amount">$12</span><span
-                      class="pricing_period py-12">/ month</span></p>
+                <p class="pricing_card-title">Project Based</p>
+                <div class="flex flex-col items-start gap-16 s:gap-10">
+                  <p class="flex items-end gap-4"><span class="pricing_amount text-balance">Custom Quote</span></p>
+                  <p class="pricing_note text-balance">Every project is different. Your quote is based on your goals, requirements, features, and project timeline.</p>
                 </div>
               </div>
-              <div class="pricing_price absolute inset-0 flex flex-col justify-between p-40 s:p-24 pb-32 s:pb-20"
+              <div class="pricing_price absolute inset-0 flex flex-col justify-between p-40 s:p-24 is-active"
                 data-plan-price="yearly" aria-hidden="true">
-                <p class="pricing_card-title">Yearly plan</p>
-                <div class="flex flex-col items-start">
-                  <p class="flex items-end gap-4"><span class="pricing_amount">$10</span><span
-                      class="pricing_period py-12">/ month</span></p>
-                  <p class="pricing_note -mt-10 self-end py-12">billed $120 yearly</p>
+                <p class="pricing_card-title">Ongoing Support</p>
+                <div class="flex flex-col items-start gap-16 s:gap-10">
+                  <p class="flex items-end gap-4"><span class="pricing_amount text-balance">Custom Retainer</span></p>
+                  <p class="pricing_note text-balance">Flexible ongoing support tailored to your website, business needs, and future improvements.</p>
                 </div>
               </div>
             </div>
             <div
               class="pricing_panel flex aspect-[535/530] w-535 shrink-0 flex-col justify-between rounded-20 bg-white p-40 l:aspect-auto l:w-full l:gap-40 l:p-30 s:p-24">
               <p class="pricing_card-title">What’s included</p>
-              <ul class="flex flex-col divide-y divide-black/20">
-                <li class="text-copy leading-1.4 flex items-start gap-15 py-16 first:pt-0 last:pb-0 l:py-10">
-                  <!-- Sits in the first line box of the text beside it (the li carries that text's font), so it scales and centres with it. --><span
-                    class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
-                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Unlimited projects, clients
-                    &amp; time tracking</span>
+              <ul class="flex flex-col divide-y divide-black/20" data-plan-list="monthly">
+                <li class="text-copy leading-1.4 flex items-start gap-15 py-14 first:pt-0 last:pb-0 l:py-10">
+                  <span class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
+                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Website and digital product design</span>
                 </li>
-                <li class="text-copy leading-1.4 flex items-start gap-15 py-16 first:pt-0 last:pb-0 l:py-10">
-                  <!-- Sits in the first line box of the text beside it (the li carries that text's font), so it scales and centres with it. --><span
-                    class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
-                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Meeting and screen recording
-                    with AI summaries</span>
+                <li class="text-copy leading-1.4 flex items-start gap-15 py-14 first:pt-0 last:pb-0 l:py-10">
+                  <span class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
+                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>UI/UX and creative direction</span>
                 </li>
-                <li class="text-copy leading-1.4 flex items-start gap-15 py-16 first:pt-0 last:pb-0 l:py-10">
-                  <!-- Sits in the first line box of the text beside it (the li carries that text's font), so it scales and centres with it. --><span
-                    class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
-                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Dictation in any app on your
-                    Mac</span>
+                <li class="text-copy leading-1.4 flex items-start gap-15 py-14 first:pt-0 last:pb-0 l:py-10">
+                  <span class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
+                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Frontend and backend development</span>
                 </li>
-                <li class="text-copy leading-1.4 flex items-start gap-15 py-16 first:pt-0 last:pb-0 l:py-10">
-                  <!-- Sits in the first line box of the text beside it (the li carries that text's font), so it scales and centres with it. --><span
-                    class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
-                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Tasks, invoices &amp; client
-                    management</span>
+                <li class="text-copy leading-1.4 flex items-start gap-15 py-14 first:pt-0 last:pb-0 l:py-10">
+                  <span class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
+                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Custom features and integrations</span>
                 </li>
-                <li class="text-copy leading-1.4 flex items-start gap-15 py-16 first:pt-0 last:pb-0 l:py-10">
-                  <!-- Sits in the first line box of the text beside it (the li carries that text's font), so it scales and centres with it. --><span
-                    class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
-                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>AI assistant to manage your
-                    workflow</span>
+                <li class="text-copy leading-1.4 flex items-start gap-15 py-14 first:pt-0 last:pb-0 l:py-10">
+                  <span class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
+                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Testing and deployment</span>
+                </li>
+                <li class="text-copy leading-1.4 flex items-start gap-15 py-14 first:pt-0 last:pb-0 l:py-10">
+                  <span class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
+                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Project-specific deliverables</span>
+                </li>
+              </ul>
+              <ul class="flex flex-col divide-y divide-black/20" data-plan-list="yearly" style="display: none;">
+                <li class="text-copy leading-1.4 flex items-start gap-15 py-14 first:pt-0 last:pb-0 l:py-10">
+                  <span class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
+                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Website maintenance and updates</span>
+                </li>
+                <li class="text-copy leading-1.4 flex items-start gap-15 py-14 first:pt-0 last:pb-0 l:py-10">
+                  <span class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
+                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Performance optimization</span>
+                </li>
+                <li class="text-copy leading-1.4 flex items-start gap-15 py-14 first:pt-0 last:pb-0 l:py-10">
+                  <span class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
+                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Bug fixes and technical support</span>
+                </li>
+                <li class="text-copy leading-1.4 flex items-start gap-15 py-14 first:pt-0 last:pb-0 l:py-10">
+                  <span class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
+                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Security and functionality checks</span>
+                </li>
+                <li class="text-copy leading-1.4 flex items-start gap-15 py-14 first:pt-0 last:pb-0 l:py-10">
+                  <span class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
+                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Feature improvements</span>
+                </li>
+                <li class="text-copy leading-1.4 flex items-start gap-15 py-14 first:pt-0 last:pb-0 l:py-10">
+                  <span class="flex h-[1lh] shrink-0 items-center" aria-hidden="true"><span
+                      class="size-[0.5em] bg-black s:size-[0.375em]"></span></span><span>Ongoing technical assistance</span>
                 </li>
               </ul>
             </div>
           </div><a
             class="pricing_cta relative mt-10 flex h-64 w-full items-center justify-between rounded-20 px-40 text-white s:px-24"
-            href="https://app.loopsii.com/sign-up" data-module="Button" data-track="pricing-signup">
+            href="#contact" data-module="Button" data-track="pricing-signup">
             <div class="btn_text-wrapper absolute inset-0 z-0">
               <div class="btn_bg-solid absolute inset-0 bg-black"></div>
               <div class="btn_bg-item absolute inset-0 bg-sage"></div>
@@ -11678,7 +11763,7 @@
               <div class="btn_bg-item absolute inset-0 bg-apricot"></div>
               <div class="btn_bg-item absolute inset-0 bg-main"></div>
             </div>
-            <div class="btn_text relative z-2">Try it free for 14 days</div>
+            <div class="btn_text relative z-2">Let's Talk About Your Project</div>
             <div class="btn_arrow-parent relative z-2 flex h-full items-center justify-end" aria-hidden="true">
               <div class="btn_arrow-icon relative aspect-square w-12"><svg width="100%" height="100%"
                   viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -12303,6 +12388,26 @@
             monthlyPrice.setAttribute('aria-hidden', 'false');
           }
         }
+        const monthlyList = document.querySelector('[data-plan-list="monthly"]');
+        const yearlyList = document.querySelector('[data-plan-list="yearly"]');
+        if (monthlyList && yearlyList) {
+          monthlyList.style.display = isYearly ? 'none' : 'flex';
+          yearlyList.style.display = isYearly ? 'flex' : 'none';
+        }
+      }
+
+      
+      // Sync list toggle when .pricing class changes (e.g. from WebGL Pricing module)
+      if (pricingSection) {
+        new MutationObserver(() => {
+          const isYearly = pricingSection.classList.contains('is-yearly');
+          const monthlyList = document.querySelector('[data-plan-list="monthly"]');
+          const yearlyList = document.querySelector('[data-plan-list="yearly"]');
+          if (monthlyList && yearlyList) {
+            monthlyList.style.display = isYearly ? 'none' : 'flex';
+            yearlyList.style.display = isYearly ? 'flex' : 'none';
+          }
+        }).observe(pricingSection, { attributes: true, attributeFilter: ['class'] });
       }
 
       if (switchBtn) {
