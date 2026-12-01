@@ -55,6 +55,11 @@
       };
     })();
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width">
   <script>
@@ -62,7 +67,7 @@
       try {
         if (sessionStorage.getItem('homies_intro_completed') === 'true') {
           document.documentElement.classList.add('intro-completed');
-          document.write('<style id="intro-completed-style">#loopsii-loader { display: none !important; } html.is-loading { overflow: auto !important; }</style>');
+          document.write('<style id="intro-completed-style">#homies-loader { display: none !important; } html.is-loading { overflow: auto !important; }</style>');
         }
       } catch (e) { }
     })();
@@ -70,72 +75,77 @@
   <style>
     @font-face {
       font-family: "Plus Jakarta Sans";
-      src: url("fonts/plus-jakarta-sans-ext.woff2") format("woff2");
+      src: url("fonts/plus-jakarta-sans.woff2") format("woff2");
       font-display: swap;
-      font-weight: 200 800;
+      font-weight: 300 800;
       font-style: normal;
-      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
     }
 
     @font-face {
-      font-family: "Plus Jakarta Sans";
-      src: url("fonts/plus-jakarta-sans.woff2") format("woff2");
+      font-family: "Plus Jakarta Sans fallback: Arial";
+      src: local("Arial");
       font-display: swap;
-      font-weight: 200 800;
+      font-weight: 300 800;
       font-style: normal;
-      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      size-adjust: 98.9231%;
+      ascent-override: 102.0995%;
+      descent-override: 29.3157%;
+      line-gap-override: 0%;
     }
 
     :root {
-      --font-title: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-title: "Plus Jakarta Sans", "Plus Jakarta Sans fallback: Arial", -apple-system, BlinkMacSystemFont, sans-serif;
     }
   </style>
   <link rel="preload" href="fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
   <style>
     @font-face {
       font-family: "Caveat";
-      src: url("fonts/caveat-ext.woff2") format("woff2");
-      font-display: swap;
-      font-weight: 400 700;
-      font-style: normal;
-      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-    }
-
-    @font-face {
-      font-family: "Caveat";
       src: url("fonts/caveat.woff2") format("woff2");
       font-display: swap;
       font-weight: 400 700;
       font-style: normal;
-      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+      font-family: "Caveat fallback: Arial";
+      src: local("Arial");
+      font-display: swap;
+      font-weight: 400 700;
+      font-style: normal;
+      size-adjust: 76.9402%;
+      ascent-override: 124.7722%;
+      descent-override: 38.9913%;
+      line-gap-override: 0%;
     }
 
     :root {
-      --font-hand: "Caveat", cursive, sans-serif;
+      --font-hand: "Caveat", "Caveat fallback: Arial", cursive, sans-serif;
     }
   </style>
   <link rel="preload" href="fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
   <style>
     @font-face {
       font-family: "Geist Mono";
-      src: url("fonts/geist-mono-ext.woff2") format("woff2");
+      src: url("fonts/geist-mono.woff2") format("woff2");
       font-display: swap;
-      font-weight: 100 900;
+      font-weight: 400 600;
       font-style: normal;
-      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
     }
 
     @font-face {
-      font-family: "Geist Mono";
-      src: url("fonts/geist-mono.woff2") format("woff2");
+      font-family: "Geist Mono fallback: Courier New";
+      src: local("Courier New");
       font-display: swap;
-      font-weight: 100 900;
+      font-weight: 400 600;
       font-style: normal;
-      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      size-adjust: 85.986%;
+      ascent-override: 116.8795%;
+      descent-override: 34.3079%;
     }
 
     :root {
-      --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --font-mono: "Geist Mono", "Geist Mono fallback: Courier New", ui-monospace, SFMono-Regular, Menlo, monospace;
     }
   </style>
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
@@ -1225,12 +1235,30 @@
       font-size: var(--label-size)
     }
 
+    .hero_title {
+      transition: opacity 0.45s ease, transform 0.45s ease
+    }
+
     .hero_title:not(:first-child) {
       width: max-content;
       height: 100%;
       position: absolute;
       top: 0;
-      left: 0
+      left: 0;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none
+    }
+
+    .hero_title.is-active {
+      opacity: 1;
+      visibility: visible
+    }
+
+    .hero_title.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none
     }
 
     .hero_title-char {
@@ -8117,12 +8145,12 @@
   </style>
   <style>
     /* ==========================================================================
-   LOOPSII EXACT DESIGN REFERENCE SPECIFICATIONS
+   HOMIES DESIGN SPECIFICATIONS
    ========================================================================== */
     :root {
-      --font-title: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --font-hand: "Caveat", cursive, sans-serif;
-      --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-title: "Plus Jakarta Sans", "Plus Jakarta Sans fallback: Arial", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-hand: "Caveat", "Caveat fallback: Arial", cursive, sans-serif;
+      --font-body: "Plus Jakarta Sans", "Plus Jakarta Sans fallback: Arial", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       --dw: 1920;
       --dh: 900;
       --to-vh: 900 * 100vh;
@@ -8382,11 +8410,11 @@
 
 
 
-  <style id="loopsii-intro-styles">
+  <style id="homies-intro-styles">
     /* ==========================================================================
-   LOOPSII AUTHENTIC INTRO ANIMATION STYLES
+   HOMIES INTRO ANIMATION STYLES
    ========================================================================== */
-    html.intro-completed #loopsii-loader {
+    html.intro-completed #homies-loader {
       display: none !important;
     }
 
@@ -8677,8 +8705,8 @@
 </head>
 
 <body data-transition="wrapper"><!-- <canvas class="canvas"></canvas> --><!-- Main -->
-  <!-- Loopsii Signature Intro Loader -->
-  <div class="loader" id="loopsii-loader" aria-hidden="true">
+  <!-- Homies Intro Loader -->
+  <div class="loader" id="homies-loader" aria-hidden="true">
     <div class="loader_sheet"></div>
     <div class="loader_box">
       <div class="loader_line loader_line-x loader_line-top"></div>
@@ -8716,8 +8744,8 @@
             <nav
               class="nav_links absolute top-1/2 left-1/2 z-2 flex -translate-x-1/2 -translate-y-1/2 items-center gap-60 l:hidden"
               aria-label="Sections">
-              <a class="nav_link" data-module="WeightHover" href="/#why-loopsii" data-nav-link="why-loopsii"
-                data-track="nav-why-loopsii">Why Homies</a><a class="nav_link" data-module="WeightHover"
+              <a class="nav_link" data-module="WeightHover" href="/#why-homies" data-nav-link="why-homies"
+                data-track="nav-why-homies">Why Homies</a><a class="nav_link" data-module="WeightHover"
                 href="/#features" data-nav-link="features" data-track="nav-features">Features</a><a class="nav_link"
                 data-module="WeightHover" href="/#pricing" data-nav-link="pricing" data-track="nav-pricing">Pricing</a>
             </nav>
@@ -8817,9 +8845,9 @@
       <div class="flex flex-col items-start gap-[0.625em] s:items-stretch s:gap-21.5">
         <div class="nav_legal-socials flex gap-30 s:justify-between s:border-b s:border-black/20 s:pb-20"><a
             href="https://wa.me/917416636417" target="_blank" rel="noopener" data-track="nav-whatsapp"
-            data-module="WeightHover">WhatsApp</a><a href="mailto:info@homiesstudio.com"
-            data-track="nav-email" data-module="WeightHover">Email</a><a href="contact.html"
-            data-track="nav-enquiry" data-module="WeightHover">Enquiry</a></div>
+            data-module="WeightHover">WhatsApp</a><a href="mailto:info@homiesstudio.com" data-track="nav-email"
+            data-module="WeightHover">Email</a><a href="contact.html" data-track="nav-enquiry"
+            data-module="WeightHover">Enquiry</a></div>
         <p>© Homies 2026</p>
       </div>
       <div class="flex flex-col items-end gap-[0.625em] s:order-first s:flex-row s:justify-between"><a href="/privacy"
@@ -8832,7 +8860,8 @@
       <div class="container max-w-none px-cont">
         <div class="hero h-(--screen-h) flex flex-col l:h-auto">
           <div class="hero_top grid main-grid pb-25 flex-none relative">
-            <h1 class="sr-only">Homies Digital Solutions Pvt. Ltd. — Digital Solutions, Websites, AI &amp; Engineering Studio</h1>
+            <h1 class="sr-only">Homies Digital Solutions Pvt. Ltd. — Digital Solutions, Websites, AI &amp; Engineering
+              Studio</h1>
             <div class="col-span-8 flex flex-col h1 l:col-span-12" aria-hidden="true">
               <div class="hero_split">One team for</div>
               <div class="flex flex-row">
@@ -9222,8 +9251,7 @@
       class="distraction relative z-3 flex flex-col overflow-clip h-[calc(var(--screen-h)*3)] -mt-(--screen-h) z-2 l:mt-0 s:h-[calc(var(--screen-h)*2.3)]">
       <div
         class="container max-w-none distraction_wrapper sticky top-0 h-(--screen-h) h2 flex justify-center items-center bg-black text-grey px-cont">
-        <canvas class="distraction_photo pointer-events-none absolute inset-0 size-full"
-          data-src="https://loopsii.com/_image?href=%2F_astro%2Fcover.DgwvykuR.png&amp;w=640&amp;h=367&amp;q=70&amp;f=webp&amp;dpl=dpl_74aUw43o7S3n9NFJ1ZxBM24TaWuz"
+        <canvas class="distraction_photo pointer-events-none absolute inset-0 size-full" data-src="assets/cover-bg.webp"
           aria-hidden="true"></canvas>
         <div class="title_wrapper flex flex-col justify-between relative p-40 min-w-1220 l:p-20 l:min-w-600 s:min-w-0">
           <p class="h2 max-w-510 self-start s:max-w-260">Too many things pulling you away</p>
@@ -9248,17 +9276,28 @@
           </div>
           <div class="distraction_tags flex max-w-818 flex-wrap justify-center gap-10 l:max-w-600 s:max-w-286 s:gap-4">
             <span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">₹2,499 website offers</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Website in just 24 hours</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Too good to be true?</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Are those reviews real?</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Ready-made templates</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">No support after delivery</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Hidden charges later?</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Will my website work?</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Who maintains my site?</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Another hackathon deadline</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">One more project to build</span>
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">₹2,499
+              website offers</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Website
+              in just 24 hours</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Too
+              good to be true?</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Are
+              those reviews real?</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Ready-made
+              templates</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">No
+              support after delivery</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Hidden
+              charges later?</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Will
+              my site actually work?</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Who
+              will maintain my site?</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Another
+              hackathon deadline</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">One
+              more project to build</span>
           </div>
         </div>
       </div>
@@ -9361,16 +9400,16 @@
         </div>
         <div class="dashboard-actions-bar">
           <button type="button" class="action-pill" id="quick-search-btn" aria-label="Search ⌘K">
-            <img src="https://loopsii.com/dashboard/icon-search.svg" class="size-16" alt="">
+            <img src="assets/icon-search.svg" class="size-16" alt="">
             <span>Search</span>
             <kbd>⌘K</kbd>
           </button>
-          <a href="#why-loopsii" class="action-pill" aria-label="Home">
-            <img src="https://loopsii.com/dashboard/icon-home.svg" class="size-16" alt="">
+          <a href="#why-homies" class="action-pill" aria-label="Home">
+            <img src="assets/icon-home.svg" class="size-16" alt="">
             <span>Home</span>
           </a>
           <a href="#activity-demo" class="action-pill" aria-label="Activity">
-            <img src="https://loopsii.com/dashboard/icon-timer.svg" class="size-16" alt="">
+            <img src="assets/icon-timer.svg" class="size-16" alt="">
             <span>Activity</span>
           </a>
         </div>
@@ -9450,7 +9489,7 @@
         </div>
       </div>
     </section>
-    <section id="why-loopsii" class="stack relative z-2 pt-120 pb-70 l:pt-100 s:pt-80">
+    <section id="why-homies" class="stack relative z-2 pt-120 pb-70 l:pt-100 s:pt-80">
       <div class="container max-w-none px-cont">
         <div class="flex flex-col items-center gap-45 text-center l:gap-24 s:gap-16">
           <p class="stack_note text-note font-hand">creative technology studio</p>
@@ -9738,10 +9777,10 @@
 
           <!-- Central Bottom Card: Homies Brand -->
           <div
-            class="stack_app stack_app--loopsii relative col-span-2 col-start-4 row-start-8 flex h-232 w-472 flex-col items-center justify-center place-self-center rounded-20 bg-white text-center l:col-start-2 l:row-start-11 s:col-start-1 s:row-start-10 shadow-sm">
+            class="stack_app stack_app--homies relative col-span-2 col-start-4 row-start-8 flex h-232 w-472 flex-col items-center justify-center place-self-center rounded-20 bg-white text-center l:col-start-2 l:row-start-11 s:col-start-1 s:row-start-10 shadow-sm">
             <img src="homies-logo.png" alt="Homies" class="h-62 object-contain mx-auto" />
             <span style="display: none;" class="stack_app-name"></span>
-            <span style="display: none;" data-loopsii-price>0</span>
+            <span style="display: none;" data-homies-price>0</span>
           </div>
         </div>
       </div>
@@ -11496,12 +11535,16 @@
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">One vision. Real solutions.</p>
-                    <p class="testimonials_quote">Homies is built to turn ideas into real solutions. From digital products and websites to AI, engineering projects, education initiatives, hackathons, workshops, and training, we bring different technology sectors together under one vision.</p>
+                    <p class="testimonials_quote">Homies is built to turn ideas into real solutions. From digital
+                      products and websites to AI, engineering projects, education initiatives, hackathons, workshops,
+                      and training, we bring different technology sectors together under one vision.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">FOUNDER</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">FOUNDER</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11511,19 +11554,23 @@
                 <div class="testimonials_row flex flex-1">
                   <div class="testimonials_side flex shrink-0 flex-col">
                     <div class="testimonials_photo relative overflow-clip"><img
-                        class="testimonials_img absolute inset-0 size-full object-cover"
-                        src="team-founder.jpg" alt="Homies Founder cartoon character" width="480" height="480"
-                        loading="lazy" draggable="false"></div>
+                        class="testimonials_img absolute inset-0 size-full object-cover" src="team-founder.jpg"
+                        alt="Homies Founder cartoon character" width="480" height="480" loading="lazy"
+                        draggable="false"></div>
                     <div class="testimonials_plate testimonials_plate--side flex-1"></div>
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">One vision. Real solutions.</p>
-                    <p class="testimonials_quote">Homies is built to turn ideas into real solutions. From digital products and websites to AI, engineering projects, education initiatives, hackathons, workshops, and training, we bring different technology sectors together under one vision.</p>
+                    <p class="testimonials_quote">Homies is built to turn ideas into real solutions. From digital
+                      products and websites to AI, engineering projects, education initiatives, hackathons, workshops,
+                      and training, we bring different technology sectors together under one vision.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">FOUNDER</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">FOUNDER</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11542,12 +11589,16 @@
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Intelligent real-world AI.</p>
-                    <p class="testimonials_quote">At Homies, we’re exploring AI, machine learning, intelligent automation, and practical software solutions. Our goal is to turn emerging technologies into useful real-world applications.</p>
+                    <p class="testimonials_quote">At Homies, we’re exploring AI, machine learning, intelligent
+                      automation, and practical software solutions. Our goal is to turn emerging technologies into
+                      useful real-world applications.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">AI DEVELOPER</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">AI DEVELOPER</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11557,19 +11608,23 @@
                 <div class="testimonials_row flex flex-1">
                   <div class="testimonials_side flex shrink-0 flex-col">
                     <div class="testimonials_photo relative overflow-clip"><img
-                        class="testimonials_img absolute inset-0 size-full object-cover"
-                        src="team-ai-developer.jpg" alt="Homies AI Developer cartoon character" width="480"
-                        height="480" loading="lazy" draggable="false"></div>
+                        class="testimonials_img absolute inset-0 size-full object-cover" src="team-ai-developer.jpg"
+                        alt="Homies AI Developer cartoon character" width="480" height="480" loading="lazy"
+                        draggable="false"></div>
                     <div class="testimonials_plate testimonials_plate--side flex-1"></div>
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Intelligent real-world AI.</p>
-                    <p class="testimonials_quote">At Homies, we’re exploring AI, machine learning, intelligent automation, and practical software solutions. Our goal is to turn emerging technologies into useful real-world applications.</p>
+                    <p class="testimonials_quote">At Homies, we’re exploring AI, machine learning, intelligent
+                      automation, and practical software solutions. Our goal is to turn emerging technologies into
+                      useful real-world applications.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">AI DEVELOPER</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">AI DEVELOPER</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11588,12 +11643,15 @@
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Beyond software.</p>
-                    <p class="testimonials_quote">We work beyond software. From embedded systems and IoT to robotics and hardware-based engineering projects, we bring technology closer to the real world.</p>
+                    <p class="testimonials_quote">We work beyond software. From embedded systems and IoT to robotics and
+                      hardware-based engineering projects, we bring technology closer to the real world.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">EMBEDDED SYSTEMS ENGINEER</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">EMBEDDED SYSTEMS ENGINEER</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11604,18 +11662,21 @@
                   <div class="testimonials_side flex shrink-0 flex-col">
                     <div class="testimonials_photo relative overflow-clip"><img
                         class="testimonials_img absolute inset-0 size-full object-cover"
-                        src="team-embedded-engineer.jpg" alt="Homies Embedded Systems Engineer cartoon character" width="480"
-                        height="480" loading="lazy" draggable="false"></div>
+                        src="team-embedded-engineer.jpg" alt="Homies Embedded Systems Engineer cartoon character"
+                        width="480" height="480" loading="lazy" draggable="false"></div>
                     <div class="testimonials_plate testimonials_plate--side flex-1"></div>
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Beyond software.</p>
-                    <p class="testimonials_quote">We work beyond software. From embedded systems and IoT to robotics and hardware-based engineering projects, we bring technology closer to the real world.</p>
+                    <p class="testimonials_quote">We work beyond software. From embedded systems and IoT to robotics and
+                      hardware-based engineering projects, we bring technology closer to the real world.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">EMBEDDED SYSTEMS ENGINEER</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">EMBEDDED SYSTEMS ENGINEER</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11634,12 +11695,16 @@
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Sharing what we build.</p>
-                    <p class="testimonials_quote">We make technology easier to discover and understand. Our focus is building the Homies brand, connecting with businesses and students, and sharing the value of what we create.</p>
+                    <p class="testimonials_quote">We make technology easier to discover and understand. Our focus is
+                      building the Homies brand, connecting with businesses and students, and sharing the value of what
+                      we create.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">MARKETING TEAM</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">MARKETING TEAM</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11649,19 +11714,23 @@
                 <div class="testimonials_row flex flex-1">
                   <div class="testimonials_side flex shrink-0 flex-col">
                     <div class="testimonials_photo relative overflow-clip"><img
-                        class="testimonials_img absolute inset-0 size-full object-cover"
-                        src="team-marketing.jpg" alt="Homies Marketing Team cartoon character" width="480" height="480"
-                        loading="lazy" draggable="false"></div>
+                        class="testimonials_img absolute inset-0 size-full object-cover" src="team-marketing.jpg"
+                        alt="Homies Marketing Team cartoon character" width="480" height="480" loading="lazy"
+                        draggable="false"></div>
                     <div class="testimonials_plate testimonials_plate--side flex-1"></div>
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Sharing what we build.</p>
-                    <p class="testimonials_quote">We make technology easier to discover and understand. Our focus is building the Homies brand, connecting with businesses and students, and sharing the value of what we create.</p>
+                    <p class="testimonials_quote">We make technology easier to discover and understand. Our focus is
+                      building the Homies brand, connecting with businesses and students, and sharing the value of what
+                      we create.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">MARKETING TEAM</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">MARKETING TEAM</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11680,12 +11749,16 @@
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Ideas into working projects.</p>
-                    <p class="testimonials_quote">Through project guidance, student initiatives, workshops, hackathons, training, and internships, we help learners gain practical experience and turn their ideas into working projects.</p>
+                    <p class="testimonials_quote">Through project guidance, student initiatives, workshops, hackathons,
+                      training, and internships, we help learners gain practical experience and turn their ideas into
+                      working projects.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">EDUCATION &amp; INNOVATION TEAM</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">EDUCATION &amp; INNOVATION TEAM</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11695,19 +11768,23 @@
                 <div class="testimonials_row flex flex-1">
                   <div class="testimonials_side flex shrink-0 flex-col">
                     <div class="testimonials_photo relative overflow-clip"><img
-                        class="testimonials_img absolute inset-0 size-full object-cover"
-                        src="team-education.jpg" alt="Homies Education and Innovation Team cartoon character" width="480"
-                        height="480" loading="lazy" draggable="false"></div>
+                        class="testimonials_img absolute inset-0 size-full object-cover" src="team-education.jpg"
+                        alt="Homies Education and Innovation Team cartoon character" width="480" height="480"
+                        loading="lazy" draggable="false"></div>
                     <div class="testimonials_plate testimonials_plate--side flex-1"></div>
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Ideas into working projects.</p>
-                    <p class="testimonials_quote">Through project guidance, student initiatives, workshops, hackathons, training, and internships, we help learners gain practical experience and turn their ideas into working projects.</p>
+                    <p class="testimonials_quote">Through project guidance, student initiatives, workshops, hackathons,
+                      training, and internships, we help learners gain practical experience and turn their ideas into
+                      working projects.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">EDUCATION &amp; INNOVATION TEAM</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">EDUCATION &amp; INNOVATION TEAM</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11726,12 +11803,16 @@
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">One vision. Real solutions.</p>
-                    <p class="testimonials_quote">Homies is built to turn ideas into real solutions. From digital products and websites to AI, engineering projects, education initiatives, hackathons, workshops, and training, we bring different technology sectors together under one vision.</p>
+                    <p class="testimonials_quote">Homies is built to turn ideas into real solutions. From digital
+                      products and websites to AI, engineering projects, education initiatives, hackathons, workshops,
+                      and training, we bring different technology sectors together under one vision.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">FOUNDER</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">FOUNDER</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11741,19 +11822,23 @@
                 <div class="testimonials_row flex flex-1">
                   <div class="testimonials_side flex shrink-0 flex-col">
                     <div class="testimonials_photo relative overflow-clip"><img
-                        class="testimonials_img absolute inset-0 size-full object-cover"
-                        src="team-founder.jpg" alt="Homies Founder cartoon character" width="480" height="480"
-                        loading="lazy" draggable="false"></div>
+                        class="testimonials_img absolute inset-0 size-full object-cover" src="team-founder.jpg"
+                        alt="Homies Founder cartoon character" width="480" height="480" loading="lazy"
+                        draggable="false"></div>
                     <div class="testimonials_plate testimonials_plate--side flex-1"></div>
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">One vision. Real solutions.</p>
-                    <p class="testimonials_quote">Homies is built to turn ideas into real solutions. From digital products and websites to AI, engineering projects, education initiatives, hackathons, workshops, and training, we bring different technology sectors together under one vision.</p>
+                    <p class="testimonials_quote">Homies is built to turn ideas into real solutions. From digital
+                      products and websites to AI, engineering projects, education initiatives, hackathons, workshops,
+                      and training, we bring different technology sectors together under one vision.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">FOUNDER</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">FOUNDER</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11772,12 +11857,16 @@
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Intelligent real-world AI.</p>
-                    <p class="testimonials_quote">At Homies, we’re exploring AI, machine learning, intelligent automation, and practical software solutions. Our goal is to turn emerging technologies into useful real-world applications.</p>
+                    <p class="testimonials_quote">At Homies, we’re exploring AI, machine learning, intelligent
+                      automation, and practical software solutions. Our goal is to turn emerging technologies into
+                      useful real-world applications.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">AI DEVELOPER</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">AI DEVELOPER</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11787,19 +11876,23 @@
                 <div class="testimonials_row flex flex-1">
                   <div class="testimonials_side flex shrink-0 flex-col">
                     <div class="testimonials_photo relative overflow-clip"><img
-                        class="testimonials_img absolute inset-0 size-full object-cover"
-                        src="team-ai-developer.jpg" alt="Homies AI Developer cartoon character" width="480"
-                        height="480" loading="lazy" draggable="false"></div>
+                        class="testimonials_img absolute inset-0 size-full object-cover" src="team-ai-developer.jpg"
+                        alt="Homies AI Developer cartoon character" width="480" height="480" loading="lazy"
+                        draggable="false"></div>
                     <div class="testimonials_plate testimonials_plate--side flex-1"></div>
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Intelligent real-world AI.</p>
-                    <p class="testimonials_quote">At Homies, we’re exploring AI, machine learning, intelligent automation, and practical software solutions. Our goal is to turn emerging technologies into useful real-world applications.</p>
+                    <p class="testimonials_quote">At Homies, we’re exploring AI, machine learning, intelligent
+                      automation, and practical software solutions. Our goal is to turn emerging technologies into
+                      useful real-world applications.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">AI DEVELOPER</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">AI DEVELOPER</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11818,12 +11911,15 @@
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Beyond software.</p>
-                    <p class="testimonials_quote">We work beyond software. From embedded systems and IoT to robotics and hardware-based engineering projects, we bring technology closer to the real world.</p>
+                    <p class="testimonials_quote">We work beyond software. From embedded systems and IoT to robotics and
+                      hardware-based engineering projects, we bring technology closer to the real world.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">EMBEDDED SYSTEMS ENGINEER</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">EMBEDDED SYSTEMS ENGINEER</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11834,18 +11930,21 @@
                   <div class="testimonials_side flex shrink-0 flex-col">
                     <div class="testimonials_photo relative overflow-clip"><img
                         class="testimonials_img absolute inset-0 size-full object-cover"
-                        src="team-embedded-engineer.jpg" alt="Homies Embedded Systems Engineer cartoon character" width="480"
-                        height="480" loading="lazy" draggable="false"></div>
+                        src="team-embedded-engineer.jpg" alt="Homies Embedded Systems Engineer cartoon character"
+                        width="480" height="480" loading="lazy" draggable="false"></div>
                     <div class="testimonials_plate testimonials_plate--side flex-1"></div>
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Beyond software.</p>
-                    <p class="testimonials_quote">We work beyond software. From embedded systems and IoT to robotics and hardware-based engineering projects, we bring technology closer to the real world.</p>
+                    <p class="testimonials_quote">We work beyond software. From embedded systems and IoT to robotics and
+                      hardware-based engineering projects, we bring technology closer to the real world.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">EMBEDDED SYSTEMS ENGINEER</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">EMBEDDED SYSTEMS ENGINEER</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11864,12 +11963,16 @@
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Sharing what we build.</p>
-                    <p class="testimonials_quote">We make technology easier to discover and understand. Our focus is building the Homies brand, connecting with businesses and students, and sharing the value of what we create.</p>
+                    <p class="testimonials_quote">We make technology easier to discover and understand. Our focus is
+                      building the Homies brand, connecting with businesses and students, and sharing the value of what
+                      we create.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">MARKETING TEAM</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">MARKETING TEAM</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11879,19 +11982,23 @@
                 <div class="testimonials_row flex flex-1">
                   <div class="testimonials_side flex shrink-0 flex-col">
                     <div class="testimonials_photo relative overflow-clip"><img
-                        class="testimonials_img absolute inset-0 size-full object-cover"
-                        src="team-marketing.jpg" alt="Homies Marketing Team cartoon character" width="480" height="480"
-                        loading="lazy" draggable="false"></div>
+                        class="testimonials_img absolute inset-0 size-full object-cover" src="team-marketing.jpg"
+                        alt="Homies Marketing Team cartoon character" width="480" height="480" loading="lazy"
+                        draggable="false"></div>
                     <div class="testimonials_plate testimonials_plate--side flex-1"></div>
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Sharing what we build.</p>
-                    <p class="testimonials_quote">We make technology easier to discover and understand. Our focus is building the Homies brand, connecting with businesses and students, and sharing the value of what we create.</p>
+                    <p class="testimonials_quote">We make technology easier to discover and understand. Our focus is
+                      building the Homies brand, connecting with businesses and students, and sharing the value of what
+                      we create.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">MARKETING TEAM</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">MARKETING TEAM</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11910,12 +12017,16 @@
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Ideas into working projects.</p>
-                    <p class="testimonials_quote">Through project guidance, student initiatives, workshops, hackathons, training, and internships, we help learners gain practical experience and turn their ideas into working projects.</p>
+                    <p class="testimonials_quote">Through project guidance, student initiatives, workshops, hackathons,
+                      training, and internships, we help learners gain practical experience and turn their ideas into
+                      working projects.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">EDUCATION &amp; INNOVATION TEAM</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">EDUCATION &amp; INNOVATION TEAM</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -11925,19 +12036,23 @@
                 <div class="testimonials_row flex flex-1">
                   <div class="testimonials_side flex shrink-0 flex-col">
                     <div class="testimonials_photo relative overflow-clip"><img
-                        class="testimonials_img absolute inset-0 size-full object-cover"
-                        src="team-education.jpg" alt="Homies Education and Innovation Team cartoon character" width="480"
-                        height="480" loading="lazy" draggable="false"></div>
+                        class="testimonials_img absolute inset-0 size-full object-cover" src="team-education.jpg"
+                        alt="Homies Education and Innovation Team cartoon character" width="480" height="480"
+                        loading="lazy" draggable="false"></div>
                     <div class="testimonials_plate testimonials_plate--side flex-1"></div>
                   </div>
                   <div class="testimonials_plate testimonials_plate--quote flex-1">
                     <p class="testimonials_title">Ideas into working projects.</p>
-                    <p class="testimonials_quote">Through project guidance, student initiatives, workshops, hackathons, training, and internships, we help learners gain practical experience and turn their ideas into working projects.</p>
+                    <p class="testimonials_quote">Through project guidance, student initiatives, workshops, hackathons,
+                      training, and internships, we help learners gain practical experience and turn their ideas into
+                      working projects.</p>
                   </div>
                 </div>
                 <div class="testimonials_plate testimonials_plate--foot flex flex-col"><span
                     class="testimonials_rule block"></span>
-                  <div class="testimonials_sign flex items-baseline justify-between"><span class="testimonials_name font-hand">EDUCATION &amp; INNOVATION TEAM</span><span class="testimonials_role label">Homies</span></div>
+                  <div class="testimonials_sign flex items-baseline justify-between"><span
+                      class="testimonials_name font-hand">EDUCATION &amp; INNOVATION TEAM</span><span
+                      class="testimonials_role label">Homies</span></div>
                 </div><svg class="testimonials_outline pointer-events-none absolute inset-0 size-full overflow-visible"
                   aria-hidden="true">
                   <path></path>
@@ -12656,7 +12771,8 @@
           href="/privacy" data-track="cookies-privacy" class="go underline underline-offset-2">Privacy Policy</a></p>
       <div class="flex shrink-0 items-center gap-8">
         <button type="button" data-track="cookies-decline" id="cookies-decline-btn"
-          class="flex h-44 shrink-0 cursor-pointer items-center rounded-full border border-black/25 px-16 text-black/70 hover:border-black hover:text-black s:h-36 s:px-14" style="font-size:0.875em;">Decline</button>
+          class="flex h-44 shrink-0 cursor-pointer items-center rounded-full border border-black/25 px-16 text-black/70 hover:border-black hover:text-black s:h-36 s:px-14"
+          style="font-size:0.875em;">Decline</button>
         <button type="button" data-track="cookies-ok" id="cookies-accept-btn"
           class="cookies_ok flex h-44 shrink-0 cursor-pointer items-center rounded-full border border-black px-24 s:h-36 s:px-18">OK</button>
       </div>
@@ -12666,17 +12782,17 @@
   <div class="search-modal-backdrop" id="search-modal" role="dialog" aria-modal="true" aria-label="Quick Search">
     <div class="search-modal-content">
       <div class="flex items-center gap-12 px-20 py-16 border-b border-black/10">
-        <img src="https://loopsii.com/dashboard/icon-search.svg" class="size-20 opacity-60" alt="">
+        <img src="assets/icon-search.svg" class="size-20 opacity-60" alt="">
         <input type="text" id="search-input" placeholder="Search services, projects, FAQ, contact..."
           class="flex-1 bg-transparent border-none outline-none text-16 text-black placeholder:text-black/40">
         <kbd class="px-8 py-4 bg-black/5 rounded text-12 font-medium text-black/60">ESC</kbd>
       </div>
       <div class="p-16 flex flex-col gap-8 max-h-[360px] overflow-y-auto text-14">
         <div class="text-12 font-semibold text-black/40 uppercase tracking-wider px-10 pt-6">Quick Navigation</div>
-        <a href="#why-loopsii"
+        <a href="#why-homies"
           class="flex items-center justify-between px-12 py-10 rounded-8 hover:bg-black/5 transition-colors">
-          <span class="flex items-center gap-10"><img src="https://loopsii.com/dashboard/icon-home.svg" class="size-16"
-              alt=""><span>Home &amp; Overview</span></span>
+          <span class="flex items-center gap-10"><img src="assets/icon-home.svg" class="size-16" alt=""><span>Home &amp;
+              Overview</span></span>
           <span class="text-12 text-black/40">Section</span>
         </a>
         <a href="#pricing"
@@ -12890,12 +13006,12 @@
   </button>
 
 
-  <script id="loopsii-intro-controller">
+  <script id="homies-intro-controller">
     // ==========================================================================
-    // LOOPSII AUTHENTIC INTRO ANIMATION CONTROLLER
+    // HOMIES INTRO ANIMATION CONTROLLER
     // ==========================================================================
-    function runLoopsiiIntro() {
-      const loader = document.getElementById('loopsii-loader');
+    function runHomiesIntro() {
+      const loader = document.getElementById('homies-loader');
       if (!loader) return;
 
       // Lock scrolling during intro
@@ -12995,7 +13111,7 @@
     function checkAndRunIntro() {
       try {
         if (sessionStorage.getItem('homies_intro_completed') === 'true') {
-          const loader = document.getElementById('loopsii-loader');
+          const loader = document.getElementById('homies-loader');
           if (loader) {
             loader.classList.add('is-done');
             loader.style.display = 'none';
@@ -13006,7 +13122,7 @@
         }
       } catch (e) { }
 
-      runLoopsiiIntro();
+      runHomiesIntro();
     }
 
     // Automatically run intro on initial page load if not already completed
@@ -13018,7 +13134,7 @@
       if (replayBtn) {
         replayBtn.addEventListener('click', () => {
           window.scrollTo({ top: 0, behavior: 'instant' });
-          runLoopsiiIntro();
+          runHomiesIntro();
         });
       }
     });
@@ -13027,7 +13143,7 @@
     window.addEventListener('pageshow', (event) => {
       try {
         if (sessionStorage.getItem('homies_intro_completed') === 'true' || event.persisted) {
-          const loader = document.getElementById('loopsii-loader');
+          const loader = document.getElementById('homies-loader');
           if (loader) {
             loader.classList.add('is-done');
             loader.style.display = 'none';
@@ -13127,6 +13243,7 @@
     .homies-mobile-sticky-cta {
       display: none;
     }
+
     @media (max-width: 767px) {
       .homies-mobile-sticky-cta {
         position: fixed;
@@ -13149,11 +13266,13 @@
         transform: translateY(12px);
         transition: opacity 0.25s ease, transform 0.25s ease;
       }
+
       .homies-mobile-sticky-cta.is-visible {
         opacity: 1;
         pointer-events: auto;
         transform: translateY(0);
       }
+
       .homies-mobile-sticky-cta .dot {
         width: 8px;
         height: 8px;
@@ -13168,7 +13287,7 @@
   </a>
 
   <script id="homies-readiness-controller">
-    (function() {
+    (function () {
       // Owner Measurement ID (configure once supplied; never loads before cookie consent)
       var HOMIES_GA_MEASUREMENT_ID = "";
 
@@ -13180,13 +13299,13 @@
         s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(HOMIES_GA_MEASUREMENT_ID);
         document.head.appendChild(s);
         window.dataLayer = window.dataLayer || [];
-        function gtag(){ window.dataLayer.push(arguments); }
+        function gtag() { window.dataLayer.push(arguments); }
         window.gtag = gtag;
         gtag('js', new Date());
         gtag('config', HOMIES_GA_MEASUREMENT_ID, { anonymize_ip: true });
       }
 
-      document.addEventListener('DOMContentLoaded', function() {
+      document.addEventListener('DOMContentLoaded', function () {
         var cookieRegion = document.querySelector('[data-module="Cookies"]');
         var acceptBtn = document.getElementById('cookies-accept-btn');
         var declineBtn = document.getElementById('cookies-decline-btn');
@@ -13199,21 +13318,21 @@
           } else if (savedConsent === 'declined') {
             if (cookieRegion) cookieRegion.style.display = 'none';
           }
-        } catch (e) {}
+        } catch (e) { }
 
         function setConsent(value) {
-          try { localStorage.setItem('homies_cookie_consent', value); } catch (e) {}
+          try { localStorage.setItem('homies_cookie_consent', value); } catch (e) { }
           if (cookieRegion) cookieRegion.style.display = 'none';
           if (value === 'accepted') loadConsentGatedAnalytics();
         }
 
-        if (acceptBtn) acceptBtn.addEventListener('click', function() { setConsent('accepted'); });
-        if (declineBtn) declineBtn.addEventListener('click', function() { setConsent('declined'); });
+        if (acceptBtn) acceptBtn.addEventListener('click', function () { setConsent('accepted'); });
+        if (declineBtn) declineBtn.addEventListener('click', function () { setConsent('declined'); });
 
         // Mobile sticky CTA visibility (only after scrolling past hero)
         var stickyCta = document.getElementById('homies-mobile-sticky-cta');
         if (stickyCta) {
-          window.addEventListener('scroll', function() {
+          window.addEventListener('scroll', function () {
             var cookieVisible = cookieRegion && cookieRegion.style.display !== 'none' && getComputedStyle(cookieRegion).opacity !== '0';
             if (window.scrollY > 360 && !cookieVisible) {
               stickyCta.classList.add('is-visible');
@@ -13222,11 +13341,46 @@
             }
           }, { passive: true });
         }
+        // Ensure Button CSS custom properties (--width, --height, --arrowSize) are populated
+        function updateButtonMetrics() {
+          document.querySelectorAll('[data-module="Button"]').forEach(function (btn) {
+            var wrap = btn.querySelector('.btn_text-wrapper');
+            var arrow = btn.querySelector('.btn_arrow-parent');
+            if (!wrap) return;
+            var h = wrap.offsetHeight;
+            if (h > 0) btn.style.setProperty('--height', h + 'px');
+            if (arrow && h > 0) {
+              arrow.style.width = h + 'px';
+              arrow.style.height = h + 'px';
+              arrow.style.flexShrink = '0';
+              btn.style.setProperty('--arrowSize', h + 'px');
+            }
+            var w = btn.offsetWidth;
+            if (w > 0) btn.style.setProperty('--width', w + 'px');
+          });
+        }
+        updateButtonMetrics();
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(updateButtonMetrics);
+        }
+        window.addEventListener('resize', updateButtonMetrics, { passive: true });
+
+        // Cycle hero titles cleanly without overlap
+        var heroTitles = document.querySelectorAll('.hero_titles .hero_title');
+        if (heroTitles.length > 1) {
+          var currentHeroIdx = 0;
+          heroTitles[0].classList.add('is-active');
+          setInterval(function () {
+            heroTitles[currentHeroIdx].classList.remove('is-active');
+            heroTitles[currentHeroIdx].classList.add('is-hidden');
+            currentHeroIdx = (currentHeroIdx + 1) % heroTitles.length;
+            heroTitles[currentHeroIdx].classList.remove('is-hidden');
+            heroTitles[currentHeroIdx].classList.add('is-active');
+          }, 2800);
+        }
       });
     })();
   </script>
 </body>
 
 </html>
-<script type="module"
-  src="https://loopsii.com/_astro/Layout.astro_astro_type_script_index_0_lang.CYij4Z1e.js?dpl=dpl_74aUw43o7S3n9NFJ1ZxBM24TaWuz"></script>
