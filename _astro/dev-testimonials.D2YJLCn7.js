@@ -1,0 +1,1 @@
+import{t as e}from"./Testimonials.BzAe5paK.js?dpl=dpl_3Pkof2DbEmb2Z53jTGEqdh5JQJZU";var t=class{constructor(e,t){this.main=e,this.app=t,this.triggerLoad=async()=>this.load()}async load(){this.testimonials=new e(this.main,this.app)}};export{t as default};
