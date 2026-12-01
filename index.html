@@ -1412,6 +1412,20 @@
       width: 36%
     }
 
+    .hero-el_mark,
+    .intro_mark {
+      background-image: url("homies-symbol.png");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: contain
+    }
+
+    .hero-el_mark svg,
+    .intro_mark svg {
+      opacity: 0 !important;
+      visibility: hidden !important
+    }
+
     @media screen and (width<=1023px) {
       .intro .intro_label {
         font-size: calc(18 * var(--hand-scale) * var(--spacing))
