@@ -672,7 +672,7 @@
     }
 
     main {
-      visibility: visible;
+      visibility: hidden;
       overflow: clip
     }
 
@@ -1235,30 +1235,12 @@
       font-size: var(--label-size)
     }
 
-    .hero_title {
-      transition: opacity 0.45s ease, transform 0.45s ease
-    }
-
     .hero_title:not(:first-child) {
       width: max-content;
       height: 100%;
       position: absolute;
       top: 0;
-      left: 0;
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none
-    }
-
-    .hero_title.is-active {
-      opacity: 1;
-      visibility: visible
-    }
-
-    .hero_title.is-hidden {
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none
+      left: 0
     }
 
     .hero_title-char {
@@ -9276,17 +9258,28 @@
           </div>
           <div class="distraction_tags flex max-w-818 flex-wrap justify-center gap-10 l:max-w-600 s:max-w-286 s:gap-4">
             <span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">₹2,499 website offers</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Website in just 24 hours</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Too good to be true?</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Are those reviews real?</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Ready-made templates</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">No support after delivery</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Hidden charges later?</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Will my site actually work?</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Who will maintain my site?</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Another hackathon deadline</span><span
-              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">One more project to build</span>
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Forgot
+              to start the timer</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Where&#39;s
+              that file?</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">How
+              long was that call?</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Did
+              I send that invoice?</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">What
+              changed last round?</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Following
+              up. Again.</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Is
+              this profitable?</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">&quot;Just
+              one more change&quot;</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Where&#39;s
+              that client task?</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Chasing
+              feedback</span><span
+              class="inner-tag flex h-60 items-center justify-center whitespace-nowrap rounded-full border border-black bg-grey px-30 text-tag font-semibold text-black l:h-50 l:px-25 s:h-32 s:px-14">Did
+              I log those hours?</span>
           </div>
         </div>
       </div>
@@ -13249,43 +13242,6 @@
               stickyCta.classList.remove('is-visible');
             }
           }, { passive: true });
-        }
-        // Ensure Button CSS custom properties (--width, --height, --arrowSize) are populated
-        function updateButtonMetrics() {
-          document.querySelectorAll('[data-module="Button"]').forEach(function(btn) {
-            var wrap = btn.querySelector('.btn_text-wrapper');
-            var arrow = btn.querySelector('.btn_arrow-parent');
-            if (!wrap) return;
-            var h = wrap.offsetHeight;
-            if (h > 0) btn.style.setProperty('--height', h + 'px');
-            if (arrow && h > 0) {
-              arrow.style.width = h + 'px';
-              arrow.style.height = h + 'px';
-              arrow.style.flexShrink = '0';
-              btn.style.setProperty('--arrowSize', h + 'px');
-            }
-            var w = btn.offsetWidth;
-            if (w > 0) btn.style.setProperty('--width', w + 'px');
-          });
-        }
-        updateButtonMetrics();
-        if (document.fonts && document.fonts.ready) {
-          document.fonts.ready.then(updateButtonMetrics);
-        }
-        window.addEventListener('resize', updateButtonMetrics, { passive: true });
-
-        // Cycle hero titles cleanly without overlap
-        var heroTitles = document.querySelectorAll('.hero_titles .hero_title');
-        if (heroTitles.length > 1) {
-          var currentHeroIdx = 0;
-          heroTitles[0].classList.add('is-active');
-          setInterval(function() {
-            heroTitles[currentHeroIdx].classList.remove('is-active');
-            heroTitles[currentHeroIdx].classList.add('is-hidden');
-            currentHeroIdx = (currentHeroIdx + 1) % heroTitles.length;
-            heroTitles[currentHeroIdx].classList.remove('is-hidden');
-            heroTitles[currentHeroIdx].classList.add('is-active');
-          }, 2800);
         }
       });
     })();
