@@ -662,7 +662,7 @@
     }
 
     main {
-      visibility: visible;
+      visibility: hidden;
       overflow: clip
     }
 
@@ -1225,30 +1225,12 @@
       font-size: var(--label-size)
     }
 
-    .hero_title {
-      transition: opacity 0.45s ease, transform 0.45s ease
-    }
-
     .hero_title:not(:first-child) {
       width: max-content;
       height: 100%;
       position: absolute;
       top: 0;
-      left: 0;
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none
-    }
-
-    .hero_title.is-active {
-      opacity: 1;
-      visibility: visible
-    }
-
-    .hero_title.is-hidden {
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none
+      left: 0
     }
 
     .hero_title-char {
@@ -13240,46 +13222,11 @@
             }
           }, { passive: true });
         }
-        // Populate Button CSS custom properties (--width, --height, --arrowSize)
-        function updateButtonMetrics() {
-          document.querySelectorAll('[data-module="Button"]').forEach(function(btn) {
-            var wrap = btn.querySelector('.btn_text-wrapper');
-            var arrow = btn.querySelector('.btn_arrow-parent');
-            if (!wrap) return;
-            var h = wrap.offsetHeight;
-            if (h > 0) btn.style.setProperty('--height', h + 'px');
-            if (arrow && h > 0) {
-              arrow.style.width = h + 'px';
-              arrow.style.height = h + 'px';
-              arrow.style.flexShrink = '0';
-              btn.style.setProperty('--arrowSize', h + 'px');
-            }
-            var w = btn.offsetWidth;
-            if (w > 0) btn.style.setProperty('--width', w + 'px');
-          });
-        }
-        updateButtonMetrics();
-        if (document.fonts && document.fonts.ready) {
-          document.fonts.ready.then(updateButtonMetrics);
-        }
-        window.addEventListener('resize', updateButtonMetrics, { passive: true });
-
-        // Cycle hero titles cleanly without overlap
-        var heroTitles = document.querySelectorAll('.hero_titles .hero_title');
-        if (heroTitles.length > 1) {
-          var currentHeroIdx = 0;
-          heroTitles[0].classList.add('is-active');
-          setInterval(function() {
-            heroTitles[currentHeroIdx].classList.remove('is-active');
-            heroTitles[currentHeroIdx].classList.add('is-hidden');
-            currentHeroIdx = (currentHeroIdx + 1) % heroTitles.length;
-            heroTitles[currentHeroIdx].classList.remove('is-hidden');
-            heroTitles[currentHeroIdx].classList.add('is-active');
-          }, 2800);
-        }
       });
     })();
   </script>
 </body>
 
 </html>
+<script type="module"
+  src="https://loopsii.com/_astro/Layout.astro_astro_type_script_index_0_lang.CYij4Z1e.js?dpl=dpl_74aUw43o7S3n9NFJ1ZxBM24TaWuz"></script>
