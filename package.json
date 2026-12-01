@@ -1,7 +1,7 @@
 {
-  "name": "loopsii-website",
+  "name": "homies-website",
   "version": "1.0.0",
-  "description": "Loopsii - All-in-one app for freelancers landing page",
+  "description": "Homies - Digital solutions, websites, AI & engineering studio",
   "scripts": {
     "start": "npx serve -l 3000 .",
     "dev": "npx serve -l 3000 ."
