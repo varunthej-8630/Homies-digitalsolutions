@@ -2466,7 +2466,21 @@
       width: calc(var(--spacing) * 340.2);
       height: calc(var(--spacing) * 292.8);
       mix-blend-mode: darken;
-      position: absolute
+      position: absolute;
+      background-color: var(--color-main);
+      -webkit-mask-image: url("homies-symbol.png");
+      mask-image: url("homies-symbol.png");
+      -webkit-mask-position: center;
+      mask-position: center;
+      -webkit-mask-repeat: no-repeat;
+      mask-repeat: no-repeat;
+      -webkit-mask-size: contain;
+      mask-size: contain
+    }
+
+    .stack_mark svg {
+      opacity: 0 !important;
+      visibility: hidden !important
     }
 
     .stack_mark path:not(defs path) {
