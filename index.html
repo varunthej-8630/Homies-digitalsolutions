@@ -15,7 +15,7 @@
             this.textAlign = 'left';
             this.textBaseline = 'alphabetic';
             const fontSize = Math.round(54 * r);
-            this.font = '600 ' + fontSize + 'px "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif';
+            this.font = '600 ' + fontSize + 'px "Roobert", -apple-system, BlinkMacSystemFont, sans-serif';
             this.letterSpacing = (-0.02 * fontSize) + 'px';
             origFill.call(this, text, 40 * r, ch - (125 * r));
             this.restore();
@@ -30,7 +30,7 @@
             this.textBaseline = 'top';
             this.globalAlpha = 0.65;
             const fontSize = Math.round(18 * r);
-            this.font = '400 ' + fontSize + 'px "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif';
+            this.font = '400 ' + fontSize + 'px "Roobert", -apple-system, BlinkMacSystemFont, sans-serif';
             const maxW = cw - (80 * r);
             const words = text.split(' ');
             let line = '';
@@ -67,25 +67,25 @@
       try {
         if (sessionStorage.getItem('homies_intro_completed') === 'true') {
           document.documentElement.classList.add('intro-completed');
-          document.write('<style id="intro-completed-style">#homies-loader { display: none !important; } html.is-loading { overflow: auto !important; }</style>');
+          document.write('<style id="intro-completed-style">#loopsii-loader { display: none !important; } html.is-loading { overflow: auto !important; }</style>');
         }
       } catch (e) { }
     })();
   </script>
   <style>
     @font-face {
-      font-family: "Plus Jakarta Sans";
-      src: url("fonts/plus-jakarta-sans.woff2") format("woff2");
+      font-family: "Saans VF-1156b2189454d62c";
+      src: url("https://loopsii.com/_astro/fonts/f1306f12b629075b.woff2?dpl=dpl_74aUw43o7S3n9NFJ1ZxBM24TaWuz") format("woff2");
       font-display: swap;
-      font-weight: 300 800;
+      font-weight: 300 900;
       font-style: normal;
     }
 
     @font-face {
-      font-family: "Plus Jakarta Sans fallback: Arial";
+      font-family: "Saans VF-1156b2189454d62c fallback: Arial";
       src: local("Arial");
       font-display: swap;
-      font-weight: 300 800;
+      font-weight: 300 900;
       font-style: normal;
       size-adjust: 98.9231%;
       ascent-override: 102.0995%;
@@ -94,21 +94,23 @@
     }
 
     :root {
-      --font-title: "Plus Jakarta Sans", "Plus Jakarta Sans fallback: Arial", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-title: "Saans VF-1156b2189454d62c", "Saans VF-1156b2189454d62c fallback: Arial", sans-serif;
     }
   </style>
-  <link rel="preload" href="fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload"
+    href="https://loopsii.com/_astro/fonts/f1306f12b629075b.woff2?dpl=dpl_74aUw43o7S3n9NFJ1ZxBM24TaWuz" as="font"
+    type="font/woff2" crossorigin>
   <style>
     @font-face {
-      font-family: "Caveat";
-      src: url("fonts/caveat.woff2") format("woff2");
+      font-family: "Caveat VF-0210161fb4759c28";
+      src: url("https://loopsii.com/_astro/fonts/fd3499837a53ca88.woff2?dpl=dpl_74aUw43o7S3n9NFJ1ZxBM24TaWuz") format("woff2");
       font-display: swap;
       font-weight: 400 700;
       font-style: normal;
     }
 
     @font-face {
-      font-family: "Caveat fallback: Arial";
+      font-family: "Caveat VF-0210161fb4759c28 fallback: Arial";
       src: local("Arial");
       font-display: swap;
       font-weight: 400 700;
@@ -120,21 +122,44 @@
     }
 
     :root {
-      --font-hand: "Caveat", "Caveat fallback: Arial", cursive, sans-serif;
+      --font-hand: "Caveat VF-0210161fb4759c28", "Caveat VF-0210161fb4759c28 fallback: Arial", sans-serif;
     }
   </style>
-  <link rel="preload" href="fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload"
+    href="https://loopsii.com/_astro/fonts/fd3499837a53ca88.woff2?dpl=dpl_74aUw43o7S3n9NFJ1ZxBM24TaWuz" as="font"
+    type="font/woff2" crossorigin>
   <style>
     @font-face {
-      font-family: "Geist Mono";
-      src: url("fonts/geist-mono.woff2") format("woff2");
+      font-family: "Geist Mono-c001706f58ecc7d6";
+      src: url("https://loopsii.com/_astro/fonts/5be90ff5e9e1a62d.woff2?dpl=dpl_74aUw43o7S3n9NFJ1ZxBM24TaWuz") format("woff2");
       font-display: swap;
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
       font-weight: 400 600;
       font-style: normal;
     }
 
     @font-face {
-      font-family: "Geist Mono fallback: Courier New";
+      font-family: "Geist Mono-c001706f58ecc7d6";
+      src: url("https://loopsii.com/_astro/fonts/181a29443484632f.woff2?dpl=dpl_74aUw43o7S3n9NFJ1ZxBM24TaWuz") format("woff2");
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      font-weight: 400 600;
+      font-style: normal;
+    }
+
+    @font-face {
+      font-family: "Geist Mono-c001706f58ecc7d6 fallback: Courier New";
+      src: local("Courier New");
+      font-display: swap;
+      font-weight: 400 600;
+      font-style: normal;
+      size-adjust: 85.986%;
+      ascent-override: 116.8795%;
+      descent-override: 34.3079%;
+    }
+
+    @font-face {
+      font-family: "Geist Mono-c001706f58ecc7d6 fallback: Courier New";
       src: local("Courier New");
       font-display: swap;
       font-weight: 400 600;
@@ -145,7 +170,7 @@
     }
 
     :root {
-      --font-mono: "Geist Mono", "Geist Mono fallback: Courier New", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --font-mono: "Geist Mono-c001706f58ecc7d6", "Geist Mono-c001706f58ecc7d6 fallback: Courier New", ui-monospace, SFMono-Regular, Menlo, monospace;
     }
   </style>
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
@@ -8127,12 +8152,12 @@
   </style>
   <style>
     /* ==========================================================================
-   HOMIES DESIGN SPECIFICATIONS
+   LOOPSII EXACT DESIGN REFERENCE SPECIFICATIONS
    ========================================================================== */
     :root {
-      --font-title: "Plus Jakarta Sans", "Plus Jakarta Sans fallback: Arial", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --font-hand: "Caveat", "Caveat fallback: Arial", cursive, sans-serif;
-      --font-body: "Plus Jakarta Sans", "Plus Jakarta Sans fallback: Arial", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-title: "Saans VF-1156b2189454d62c", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-hand: "Caveat VF-0210161fb4759c28", "Caveat", cursive, sans-serif;
+      --font-body: "Saans VF-1156b2189454d62c", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       --dw: 1920;
       --dh: 900;
       --to-vh: 900 * 100vh;
@@ -8392,11 +8417,11 @@
 
 
 
-  <style id="homies-intro-styles">
+  <style id="loopsii-intro-styles">
     /* ==========================================================================
-   HOMIES INTRO ANIMATION STYLES
+   LOOPSII AUTHENTIC INTRO ANIMATION STYLES
    ========================================================================== */
-    html.intro-completed #homies-loader {
+    html.intro-completed #loopsii-loader {
       display: none !important;
     }
 
@@ -8687,8 +8712,8 @@
 </head>
 
 <body data-transition="wrapper"><!-- <canvas class="canvas"></canvas> --><!-- Main -->
-  <!-- Homies Intro Loader -->
-  <div class="loader" id="homies-loader" aria-hidden="true">
+  <!-- Loopsii Signature Intro Loader -->
+  <div class="loader" id="loopsii-loader" aria-hidden="true">
     <div class="loader_sheet"></div>
     <div class="loader_box">
       <div class="loader_line loader_line-x loader_line-top"></div>
@@ -8726,8 +8751,8 @@
             <nav
               class="nav_links absolute top-1/2 left-1/2 z-2 flex -translate-x-1/2 -translate-y-1/2 items-center gap-60 l:hidden"
               aria-label="Sections">
-              <a class="nav_link" data-module="WeightHover" href="/#why-homies" data-nav-link="why-homies"
-                data-track="nav-why-homies">Why Homies</a><a class="nav_link" data-module="WeightHover"
+              <a class="nav_link" data-module="WeightHover" href="/#why-loopsii" data-nav-link="why-loopsii"
+                data-track="nav-why-loopsii">Why Homies</a><a class="nav_link" data-module="WeightHover"
                 href="/#features" data-nav-link="features" data-track="nav-features">Features</a><a class="nav_link"
                 data-module="WeightHover" href="/#pricing" data-nav-link="pricing" data-track="nav-pricing">Pricing</a>
             </nav>
@@ -9233,7 +9258,7 @@
       <div
         class="container max-w-none distraction_wrapper sticky top-0 h-(--screen-h) h2 flex justify-center items-center bg-black text-grey px-cont">
         <canvas class="distraction_photo pointer-events-none absolute inset-0 size-full"
-          data-src="assets/cover-bg.webp"
+          data-src="https://loopsii.com/_image?href=%2F_astro%2Fcover.DgwvykuR.png&amp;w=640&amp;h=367&amp;q=70&amp;f=webp&amp;dpl=dpl_74aUw43o7S3n9NFJ1ZxBM24TaWuz"
           aria-hidden="true"></canvas>
         <div class="title_wrapper flex flex-col justify-between relative p-40 min-w-1220 l:p-20 l:min-w-600 s:min-w-0">
           <p class="h2 max-w-510 self-start s:max-w-260">Too many things pulling you away</p>
@@ -9382,16 +9407,16 @@
         </div>
         <div class="dashboard-actions-bar">
           <button type="button" class="action-pill" id="quick-search-btn" aria-label="Search ⌘K">
-            <img src="assets/icon-search.svg" class="size-16" alt="">
+            <img src="https://loopsii.com/dashboard/icon-search.svg" class="size-16" alt="">
             <span>Search</span>
             <kbd>⌘K</kbd>
           </button>
-          <a href="#why-homies" class="action-pill" aria-label="Home">
-            <img src="assets/icon-home.svg" class="size-16" alt="">
+          <a href="#why-loopsii" class="action-pill" aria-label="Home">
+            <img src="https://loopsii.com/dashboard/icon-home.svg" class="size-16" alt="">
             <span>Home</span>
           </a>
           <a href="#activity-demo" class="action-pill" aria-label="Activity">
-            <img src="assets/icon-timer.svg" class="size-16" alt="">
+            <img src="https://loopsii.com/dashboard/icon-timer.svg" class="size-16" alt="">
             <span>Activity</span>
           </a>
         </div>
@@ -9471,7 +9496,7 @@
         </div>
       </div>
     </section>
-    <section id="why-homies" class="stack relative z-2 pt-120 pb-70 l:pt-100 s:pt-80">
+    <section id="why-loopsii" class="stack relative z-2 pt-120 pb-70 l:pt-100 s:pt-80">
       <div class="container max-w-none px-cont">
         <div class="flex flex-col items-center gap-45 text-center l:gap-24 s:gap-16">
           <p class="stack_note text-note font-hand">creative technology studio</p>
@@ -9759,10 +9784,10 @@
 
           <!-- Central Bottom Card: Homies Brand -->
           <div
-            class="stack_app stack_app--homies relative col-span-2 col-start-4 row-start-8 flex h-232 w-472 flex-col items-center justify-center place-self-center rounded-20 bg-white text-center l:col-start-2 l:row-start-11 s:col-start-1 s:row-start-10 shadow-sm">
+            class="stack_app stack_app--loopsii relative col-span-2 col-start-4 row-start-8 flex h-232 w-472 flex-col items-center justify-center place-self-center rounded-20 bg-white text-center l:col-start-2 l:row-start-11 s:col-start-1 s:row-start-10 shadow-sm">
             <img src="homies-logo.png" alt="Homies" class="h-62 object-contain mx-auto" />
             <span style="display: none;" class="stack_app-name"></span>
-            <span style="display: none;" data-homies-price>0</span>
+            <span style="display: none;" data-loopsii-price>0</span>
           </div>
         </div>
       </div>
@@ -12687,16 +12712,16 @@
   <div class="search-modal-backdrop" id="search-modal" role="dialog" aria-modal="true" aria-label="Quick Search">
     <div class="search-modal-content">
       <div class="flex items-center gap-12 px-20 py-16 border-b border-black/10">
-        <img src="assets/icon-search.svg" class="size-20 opacity-60" alt="">
+        <img src="https://loopsii.com/dashboard/icon-search.svg" class="size-20 opacity-60" alt="">
         <input type="text" id="search-input" placeholder="Search services, projects, FAQ, contact..."
           class="flex-1 bg-transparent border-none outline-none text-16 text-black placeholder:text-black/40">
         <kbd class="px-8 py-4 bg-black/5 rounded text-12 font-medium text-black/60">ESC</kbd>
       </div>
       <div class="p-16 flex flex-col gap-8 max-h-[360px] overflow-y-auto text-14">
         <div class="text-12 font-semibold text-black/40 uppercase tracking-wider px-10 pt-6">Quick Navigation</div>
-        <a href="#why-homies"
+        <a href="#why-loopsii"
           class="flex items-center justify-between px-12 py-10 rounded-8 hover:bg-black/5 transition-colors">
-          <span class="flex items-center gap-10"><img src="assets/icon-home.svg" class="size-16"
+          <span class="flex items-center gap-10"><img src="https://loopsii.com/dashboard/icon-home.svg" class="size-16"
               alt=""><span>Home &amp; Overview</span></span>
           <span class="text-12 text-black/40">Section</span>
         </a>
@@ -12911,12 +12936,12 @@
   </button>
 
 
-  <script id="homies-intro-controller">
+  <script id="loopsii-intro-controller">
     // ==========================================================================
-    // HOMIES INTRO ANIMATION CONTROLLER
+    // LOOPSII AUTHENTIC INTRO ANIMATION CONTROLLER
     // ==========================================================================
-    function runHomiesIntro() {
-      const loader = document.getElementById('homies-loader');
+    function runLoopsiiIntro() {
+      const loader = document.getElementById('loopsii-loader');
       if (!loader) return;
 
       // Lock scrolling during intro
@@ -13016,7 +13041,7 @@
     function checkAndRunIntro() {
       try {
         if (sessionStorage.getItem('homies_intro_completed') === 'true') {
-          const loader = document.getElementById('homies-loader');
+          const loader = document.getElementById('loopsii-loader');
           if (loader) {
             loader.classList.add('is-done');
             loader.style.display = 'none';
@@ -13027,7 +13052,7 @@
         }
       } catch (e) { }
 
-      runHomiesIntro();
+      runLoopsiiIntro();
     }
 
     // Automatically run intro on initial page load if not already completed
@@ -13039,7 +13064,7 @@
       if (replayBtn) {
         replayBtn.addEventListener('click', () => {
           window.scrollTo({ top: 0, behavior: 'instant' });
-          runHomiesIntro();
+          runLoopsiiIntro();
         });
       }
     });
@@ -13048,7 +13073,7 @@
     window.addEventListener('pageshow', (event) => {
       try {
         if (sessionStorage.getItem('homies_intro_completed') === 'true' || event.persisted) {
-          const loader = document.getElementById('homies-loader');
+          const loader = document.getElementById('loopsii-loader');
           if (loader) {
             loader.classList.add('is-done');
             loader.style.display = 'none';
@@ -13249,3 +13274,5 @@
 </body>
 
 </html>
+<script type="module"
+  src="https://loopsii.com/_astro/Layout.astro_astro_type_script_index_0_lang.CYij4Z1e.js?dpl=dpl_74aUw43o7S3n9NFJ1ZxBM24TaWuz"></script>
