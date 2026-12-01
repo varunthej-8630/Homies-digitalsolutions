@@ -173,8 +173,10 @@
       --font-mono: "Geist Mono-c001706f58ecc7d6", "Geist Mono-c001706f58ecc7d6 fallback: Courier New", ui-monospace, SFMono-Regular, Menlo, monospace;
     }
   </style>
-  <link rel="icon" type="image/png" href="homies-logo.png">
-  <link rel="apple-touch-icon" href="homies-logo.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
   <!-- Canonical & sitemap URLs pending official Homies production domain -->
   <meta name="generator" content="Astro v7.0.6">
   <title>Homies — Digital Solutions, Websites, AI &amp; Engineering Studio</title>
@@ -187,7 +189,7 @@
   <meta property="og:title" content="Homies — Digital Solutions, Websites, AI &amp; Engineering Studio">
   <meta property="og:description"
     content="Homies is a digital solutions and development studio specializing in website design and development, UI/UX design, custom web applications, AI/ML solutions, software and hardware engineering projects, student mentorship, workshops, and training programs.">
-  <meta property="og:image" content="homies-logo.png">
+  <meta property="og:image" content="og-image.png">
   <meta property="og:image:width" content="1800">
   <meta property="og:image:height" content="945">
   <meta property="og:locale" content="en_US">
@@ -195,7 +197,7 @@
   <meta name="twitter:title" content="Homies — Digital Solutions, Websites, AI &amp; Engineering Studio">
   <meta name="twitter:description"
     content="Homies is a digital solutions and development studio specializing in website design and development, UI/UX design, custom web applications, AI/ML solutions, software and hardware engineering projects, student mentorship, workshops, and training programs.">
-  <meta name="twitter:image" content="homies-logo.png">
+  <meta name="twitter:image" content="og-image.png">
   <meta name="chrome" content="nointentdetection">
   <script
     type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","name":"Homies","logo":"homies-logo.png","email":"info@homiesstudio.com","telephone":"+91-7416636417","description":"Homies is a digital solutions and development studio specializing in website design and development, UI/UX design, custom web applications, AI and machine learning solutions, software and hardware engineering projects, student mentorship, college collaborations, hackathons, workshops, and training programs."},{"@context":"https://schema.org","@type":"WebSite","name":"Homies"}]</script>
@@ -12732,8 +12734,12 @@
       class="cookies_card pointer-events-auto flex items-center gap-20 rounded-20 bg-white py-15 pr-15 pl-25 shadow-[0_4px_45px_rgba(0,0,0,0.08)] s:pl-20">
       <p class="cookies_text flex-1">We use cookies to keep the site working and to see how it’s used. <a
           href="/privacy" data-track="cookies-privacy" class="go underline underline-offset-2">Privacy Policy</a></p>
-      <button type="button" data-track="cookies-ok"
-        class="cookies_ok flex h-44 shrink-0 cursor-pointer items-center rounded-full border border-black px-24 s:h-36 s:px-18">OK</button>
+      <div class="flex shrink-0 items-center gap-8">
+        <button type="button" data-track="cookies-decline" id="cookies-decline-btn"
+          class="flex h-44 shrink-0 cursor-pointer items-center rounded-full border border-black/25 px-16 text-black/70 hover:border-black hover:text-black s:h-36 s:px-14" style="font-size:0.875em;">Decline</button>
+        <button type="button" data-track="cookies-ok" id="cookies-accept-btn"
+          class="cookies_ok flex h-44 shrink-0 cursor-pointer items-center rounded-full border border-black px-24 s:h-36 s:px-18">OK</button>
+      </div>
     </div>
   </div>
   <!-- ⌘K Search Modal -->
@@ -13195,6 +13201,110 @@
   </script>
 
 
+
+  <!-- Mobile-Only Sticky CTA -->
+  <style>
+    .homies-mobile-sticky-cta {
+      display: none;
+    }
+    @media (max-width: 767px) {
+      .homies-mobile-sticky-cta {
+        position: fixed;
+        bottom: 20px;
+        left: 16px;
+        z-index: 998;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 18px;
+        border-radius: 9999px;
+        background: #000000;
+        color: #FFFFFF;
+        font-size: 13.5px;
+        font-weight: 600;
+        text-decoration: none;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(12px);
+        transition: opacity 0.25s ease, transform 0.25s ease;
+      }
+      .homies-mobile-sticky-cta.is-visible {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+      }
+      .homies-mobile-sticky-cta .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #FF7F51;
+      }
+    }
+  </style>
+  <a href="contact.html" class="homies-mobile-sticky-cta" id="homies-mobile-sticky-cta" aria-label="Talk to Homies">
+    <span class="dot" aria-hidden="true"></span>
+    <span>Talk to Homies</span>
+  </a>
+
+  <script id="homies-readiness-controller">
+    (function() {
+      // Owner Measurement ID (configure once supplied; never loads before cookie consent)
+      var HOMIES_GA_MEASUREMENT_ID = "";
+
+      function loadConsentGatedAnalytics() {
+        if (!HOMIES_GA_MEASUREMENT_ID || window.__homiesAnalyticsLoaded) return;
+        window.__homiesAnalyticsLoaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(HOMIES_GA_MEASUREMENT_ID);
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ window.dataLayer.push(arguments); }
+        window.gtag = gtag;
+        gtag('js', new Date());
+        gtag('config', HOMIES_GA_MEASUREMENT_ID, { anonymize_ip: true });
+      }
+
+      document.addEventListener('DOMContentLoaded', function() {
+        var cookieRegion = document.querySelector('[data-module="Cookies"]');
+        var acceptBtn = document.getElementById('cookies-accept-btn');
+        var declineBtn = document.getElementById('cookies-decline-btn');
+
+        try {
+          var savedConsent = localStorage.getItem('homies_cookie_consent');
+          if (savedConsent === 'accepted') {
+            if (cookieRegion) cookieRegion.style.display = 'none';
+            loadConsentGatedAnalytics();
+          } else if (savedConsent === 'declined') {
+            if (cookieRegion) cookieRegion.style.display = 'none';
+          }
+        } catch (e) {}
+
+        function setConsent(value) {
+          try { localStorage.setItem('homies_cookie_consent', value); } catch (e) {}
+          if (cookieRegion) cookieRegion.style.display = 'none';
+          if (value === 'accepted') loadConsentGatedAnalytics();
+        }
+
+        if (acceptBtn) acceptBtn.addEventListener('click', function() { setConsent('accepted'); });
+        if (declineBtn) declineBtn.addEventListener('click', function() { setConsent('declined'); });
+
+        // Mobile sticky CTA visibility (only after scrolling past hero)
+        var stickyCta = document.getElementById('homies-mobile-sticky-cta');
+        if (stickyCta) {
+          window.addEventListener('scroll', function() {
+            var cookieVisible = cookieRegion && cookieRegion.style.display !== 'none' && getComputedStyle(cookieRegion).opacity !== '0';
+            if (window.scrollY > 360 && !cookieVisible) {
+              stickyCta.classList.add('is-visible');
+            } else {
+              stickyCta.classList.remove('is-visible');
+            }
+          }, { passive: true });
+        }
+      });
+    })();
+  </script>
 </body>
 
 </html>
