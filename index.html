@@ -2416,6 +2416,26 @@
       .stack_side {
         font-size: calc(24 * var(--spacing))
       }
+
+      .stack_stat {
+        padding-left: calc(12 * var(--spacing));
+        padding-right: calc(8 * var(--spacing));
+        min-width: 0
+      }
+
+      .stack_stat .stack_stat-num,
+      .stack_stat .stack_stat-num>span {
+        font-size: calc(24 * var(--spacing));
+        white-space: normal;
+        line-height: 1.15
+      }
+
+      .stack_stat .stack_stat-label {
+        font-size: calc(14 * var(--spacing));
+        white-space: normal;
+        margin-top: calc(4 * var(--spacing));
+        line-height: 1.25
+      }
     }
 
     @media screen and (width>=1024px) {
