@@ -4,5 +4,4 @@ Disallow: /thank-you
 Disallow: /thank-you.html
 Disallow: /404.html
 
-# Sitemap URL will be added once the official Homies production domain is configured:
-# Sitemap: https://<your-domain>/sitemap.xml
+Sitemap: https://www.homiesstudio.com/sitemap.xml
