@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Software Wing — Custom Software, Websites, Web Apps &amp; AI Solutions | Homies Studio</title>
+  <meta name="description" content="Homies Studio Software Wing builds business websites, SaaS web applications, Android &amp; cross-platform mobile apps, custom CRM/ERP software, AI agents, and startup MVPs.">
+  <meta name="keywords" content="custom software development, website development, web application development, SaaS development, mobile app development, AI solutions, digital product development, Homies Studio">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#f0f0f0">
+  <link rel="canonical" href="https://www.homiesstudio.com/software">
+  <link rel="icon" href="https://www.homiesstudio.com/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://www.homiesstudio.com/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://www.homiesstudio.com/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://www.homiesstudio.com/apple-touch-icon.png">
+  <link rel="manifest" href="https://www.homiesstudio.com/site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Homies Studio">
+  <meta property="og:url" content="https://www.homiesstudio.com/software">
+  <meta property="og:title" content="Software Wing — Custom Software, Websites, Web Apps &amp; AI | Homies Studio">
+  <meta property="og:description" content="From business websites to advanced digital products, Homies helps businesses and startups design, develop and launch technology that solves real problems.">
+  <meta property="og:image" content="https://www.homiesstudio.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Software Wing — Custom Software, Websites, Web Apps &amp; AI | Homies Studio">
+  <meta name="twitter:description" content="From business websites to advanced digital products, Homies helps businesses and startups design, develop and launch technology that solves real problems.">
+  <meta name="twitter:image" content="https://www.homiesstudio.com/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Geist+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Homies Studio Software Wing",
+      "serviceType": "Custom Software, Website, Web Application, Mobile App & AI Development",
+      "provider": {
+        "@type": "Organization",
+        "name": "Homies Studio",
+        "legalName": "Homies Digital Solutions Pvt. Ltd.",
+        "url": "https://www.homiesstudio.com/",
+        "logo": "https://www.homiesstudio.com/homies-logo.png"
+      },
+      "url": "https://www.homiesstudio.com/software",
+      "description": "From business websites to advanced digital products, Homies helps businesses and startups design, develop and launch technology that solves real problems."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.homiesstudio.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Software Wing", "item": "https://www.homiesstudio.com/software" }
+      ]
+    }
+  ]
+  </script>
+  <style>
+    :root {
+      --color-bg: #faf9f7;
+      --color-grey: #f0f0f0;
+      --color-white: #ffffff;
+      --color-black: #000000;
+      --color-apricot: #ff7f51;
+      --color-sky: #b1d3fe;
+      --color-sage: #aac2aa;
+      --color-main: #c4f041;
+      --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-hand: "Caveat", cursive;
+      --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --border: 1px solid rgba(0, 0, 0, 0.1);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: var(--color-grey);
+      background-image:
+        linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+      background-size: 96px 96px;
+      color: var(--color-black);
+      font-family: var(--font-body);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* Pill Navbar matching Homies design system */
+    .nav-wrap {
+      position: fixed;
+      top: 16px;
+      left: 24px;
+      right: 24px;
+      z-index: 50;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .nav-bar {
+      pointer-events: auto;
+      width: 100%;
+      max-width: 1360px;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(0, 0, 0, 0.1);
+      border-radius: 999px;
+      padding: 8px 10px 8px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+    }
+    .nav-logo img { height: 22px; width: auto; display: block; }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .nav-links a { opacity: 0.78; transition: opacity 0.2s ease; white-space: nowrap; }
+    .nav-links a:hover, .nav-links a.is-active { opacity: 1; font-weight: 700; }
+    .nav-links a.is-active { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--color-black);
+      color: var(--color-white);
+      border-radius: 999px;
+      padding: 10px 20px;
+      font-size: 13.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease;
+    }
+    .nav-cta:hover { background: var(--color-apricot); color: var(--color-black); transform: translateY(-1px); }
+
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 112px 24px 64px;
+    }
+
+    /* Hero Card */
+    .wing-hero {
+      background: var(--color-white);
+      border: var(--border);
+      border-radius: 24px;
+      padding: 56px 48px;
+      box-shadow: 0 4px 45px rgba(0, 0, 0, 0.05);
+      margin-bottom: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+    .wing-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .wing-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: var(--color-sky);
+      color: var(--color-black);
+    }
+    .wing-hand {
+      font-family: var(--font-hand);
+      font-size: 26px;
+      font-weight: 600;
+      color: var(--color-apricot);
+      line-height: 1;
+    }
+    h1 {
+      font-size: clamp(34px, 4.6vw, 62px);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.05;
+      max-width: 18ch;
+      margin-bottom: 20px;
+    }
+    .hero-sub {
+      font-size: clamp(16px, 1.5vw, 20px);
+      color: rgba(0, 0, 0, 0.72);
+      max-width: 64ch;
+      line-height: 1.6;
+      margin-bottom: 32px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--color-black);
+      color: var(--color-white);
+      padding: 15px 26px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease;
+    }
+    .btn-primary:hover { background: var(--color-apricot); color: var(--color-black); transform: translateY(-1px); }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--color-grey);
+      color: var(--color-black);
+      border: 1px solid rgba(0, 0, 0, 0.14);
+      padding: 14px 22px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+    .btn-secondary:hover { background: var(--color-white); border-color: var(--color-black); }
+
+    /* Sections */
+    .section-block { margin-bottom: 28px; }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+      padding: 0 4px;
+    }
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: rgba(0, 0, 0, 0.55);
+      margin-bottom: 6px;
+    }
+    h2 {
+      font-size: clamp(26px, 3vw, 38px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+
+    /* Audience pills */
+    .audience-card {
+      background: var(--color-white);
+      border: var(--border);
+      border-radius: 20px;
+      padding: 28px 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .audience-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .audience-pill {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--color-grey);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    /* Service Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .service-card {
+      background: var(--color-white);
+      border: var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    }
+    .service-code {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: rgba(0, 0, 0, 0.6);
+      margin-bottom: 8px;
+    }
+    .service-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .dot-sky { background: var(--color-sky); }
+    .dot-apricot { background: var(--color-apricot); }
+    .dot-sage { background: var(--color-sage); }
+    .dot-main { background: var(--color-main); }
+    .service-card h3 {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      margin-bottom: 12px;
+    }
+    .service-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+    }
+    .service-list li {
+      font-size: 14.5px;
+      color: rgba(0, 0, 0, 0.78);
+      padding-left: 16px;
+      position: relative;
+    }
+    .service-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.35);
+    }
+
+    /* Unified Hardware + Software Card */
+    .unified-card {
+      background: var(--color-black);
+      color: var(--color-white);
+      border-radius: 24px;
+      padding: 40px 42px;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .unified-card .wing-pill { background: var(--color-main); color: var(--color-black); }
+    .unified-card h2 { color: var(--color-white); margin: 14px 0 12px; }
+    .unified-card p { color: rgba(255, 255, 255, 0.78); font-size: 15.5px; line-height: 1.65; }
+    .unified-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .unified-chip {
+      padding: 9px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--color-white);
+    }
+    .unified-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 20px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      background: var(--color-white);
+      color: var(--color-black);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .unified-link:hover { background: var(--color-apricot); }
+
+    /* 5-Stage Process */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .process-card {
+      background: var(--color-white);
+      border: var(--border);
+      border-radius: 18px;
+      padding: 22px 20px;
+    }
+    .process-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--color-apricot);
+      margin-bottom: 10px;
+    }
+    .process-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
+    .process-card p { font-size: 13.5px; color: rgba(0, 0, 0, 0.72); line-height: 1.5; }
+
+    /* Closing CTA */
+    .closing-cta {
+      background: var(--color-apricot);
+      border-radius: 24px;
+      padding: 44px 42px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .closing-cta h2 { max-width: 24ch; margin-bottom: 10px; }
+    .closing-cta p { max-width: 56ch; font-size: 16px; color: rgba(0, 0, 0, 0.85); }
+
+    /* Footer matching .nav_legal */
+    .site-footer {
+      max-width: 1280px;
+      margin: 0 auto 36px;
+      padding: 0 24px;
+    }
+    .footer-card {
+      background: var(--color-white);
+      border: var(--border);
+      border-radius: 20px;
+      padding: 28px 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      font-size: 14px;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 22px; font-weight: 500; }
+    .footer-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    @media (max-width: 1023px) {
+      .nav-links { display: none; }
+      .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .unified-card { grid-template-columns: 1fr; }
+      .process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .nav-wrap { left: 12px; right: 12px; top: 12px; }
+      .nav-bar { padding: 6px 8px 6px 16px; }
+      .nav-cta { padding: 8px 14px; font-size: 12.5px; }
+      .container { padding: 92px 16px 40px; }
+      .wing-hero { padding: 30px 22px; }
+      .services-grid, .process-grid { grid-template-columns: 1fr; }
+      .unified-card, .closing-cta, .audience-card { padding: 26px 22px; }
+      .site-footer { padding: 0 16px; }
+      .footer-card { padding: 22px 20px; flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="nav-wrap">
+    <div class="nav-bar">
+      <a href="/" aria-label="HOMIES Home" class="nav-logo">
+        <img src="homies-logo.png" alt="HOMIES" width="113" height="38">
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/#why-loopsii">Why Homies</a>
+        <a href="/#features">Features</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/software" class="is-active" aria-current="page">Software</a>
+        <a href="/hardware">Hardware</a>
+      </nav>
+      <a href="/contact?wing=software" class="nav-cta">Discuss Your Software Project</a>
+    </div>
+  </div>
+
+  <main class="container">
+    <section class="wing-hero">
+      <div class="wing-badge-row">
+        <span class="wing-pill">SOFTWARE WING</span>
+        <span class="wing-hand">Giving Life to Ideas.</span>
+      </div>
+      <h1>Your Ideas. Our Technology. Built Into Reality.</h1>
+      <p class="hero-sub">From business websites to advanced digital products, Homies helps businesses and startups design, develop and launch technology that solves real problems.</p>
+      <div class="hero-actions">
+        <a href="/contact?wing=software" class="btn-primary">Discuss Your Software Project</a>
+        <a href="/hardware" class="btn-secondary">Explore Hardware Wing &rarr;</a>
+      </div>
+    </section>
+
+    <section class="section-block" aria-label="Who we build for">
+      <div class="audience-card">
+        <div>
+          <div class="section-kicker">Built For</div>
+          <h2 style="font-size: 22px;">Teams and founders shipping real software</h2>
+        </div>
+        <div class="audience-pills">
+          <span class="audience-pill">Business owners</span>
+          <span class="audience-pill">Entrepreneurs</span>
+          <span class="audience-pill">Startup founders</span>
+          <span class="audience-pill">Companies</span>
+          <span class="audience-pill">Product teams</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Software Capabilities</div>
+          <h2>Six core software disciplines, one studio</h2>
+        </div>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <div>
+            <div class="service-code"><span class="service-dot dot-apricot"></span>A. WEBSITE DEVELOPMENT</div>
+            <h3>Website Development</h3>
+            <ul class="service-list">
+              <li>Business websites</li>
+              <li>Corporate websites</li>
+              <li>Portfolio websites</li>
+              <li>E-commerce platforms</li>
+              <li>Landing pages</li>
+              <li>Booking platforms</li>
+              <li>Custom websites</li>
+              <li>Website redesign</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-code"><span class="service-dot dot-sky"></span>B. WEB APPLICATIONS</div>
+            <h3>Web Application Development</h3>
+            <ul class="service-list">
+              <li>SaaS applications</li>
+              <li>Custom web platforms</li>
+              <li>Customer portals</li>
+              <li>Admin dashboards</li>
+              <li>Business management applications</li>
+              <li>API integrations</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-code"><span class="service-dot dot-sage"></span>C. MOBILE APPLICATIONS</div>
+            <h3>Mobile Application Development</h3>
+            <ul class="service-list">
+              <li>Android applications</li>
+              <li>Cross-platform applications</li>
+              <li>Mobile application backends</li>
+              <li>API integrations</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-code"><span class="service-dot dot-main"></span>D. CUSTOM SOFTWARE</div>
+            <h3>Custom Software Development</h3>
+            <ul class="service-list">
+              <li>CRM systems</li>
+              <li>ERP systems</li>
+              <li>Inventory management</li>
+              <li>Billing systems</li>
+              <li>Business automation software</li>
+              <li>Custom management systems</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-code"><span class="service-dot dot-apricot"></span>E. AI &amp; INTELLIGENT SYSTEMS</div>
+            <h3>AI &amp; Intelligent Solutions</h3>
+            <ul class="service-list">
+              <li>AI agent development</li>
+              <li>AI-powered applications</li>
+              <li>Chatbots</li>
+              <li>Workflow automation</li>
+              <li>Machine learning applications</li>
+              <li>Computer vision solutions</li>
+              <li>AI integrations</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-code"><span class="service-dot dot-sky"></span>F. DIGITAL PRODUCTS</div>
+            <h3>Digital Product Development</h3>
+            <ul class="service-list">
+              <li>Startup MVPs</li>
+              <li>Product architecture</li>
+              <li>UI/UX design</li>
+              <li>Frontend and backend development</li>
+              <li>Database architecture</li>
+              <li>Product deployment</li>
+              <li>Testing and maintenance</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="unified-card">
+        <div>
+          <span class="wing-pill">SOFTWARE + HARDWARE TOGETHER</span>
+          <h2>One studio for connected products</h2>
+          <p>Software and hardware are not isolated silos at Homies. When a startup wants to develop a smart connected device, our Software Wing and Hardware Wing collaborate end-to-end across firmware, electronics, cloud dashboards, backend APIs, and AI.</p>
+          <a href="/hardware" class="unified-link">See Hardware Wing &rarr;</a>
+        </div>
+        <div class="unified-chips" aria-label="Unified product development capabilities">
+          <span class="unified-chip">Initial research</span>
+          <span class="unified-chip">Hardware architecture</span>
+          <span class="unified-chip">Electronics development</span>
+          <span class="unified-chip">Embedded firmware</span>
+          <span class="unified-chip">Sensor integration</span>
+          <span class="unified-chip">Software dashboard</span>
+          <span class="unified-chip">Backend development</span>
+          <span class="unified-chip">AI integration where required</span>
+          <span class="unified-chip">Testing &amp; prototype validation</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Shared Development Process</div>
+          <h2>How we take ideas to working software</h2>
+        </div>
+      </div>
+      <div class="process-grid">
+        <div class="process-card">
+          <div class="process-num">01 — UNDERSTAND</div>
+          <h3>Understand</h3>
+          <p>Understand the idea, requirements and problem.</p>
+        </div>
+        <div class="process-card">
+          <div class="process-num">02 — RESEARCH &amp; PLAN</div>
+          <h3>Research &amp; Plan</h3>
+          <p>Study feasibility, technology and architecture.</p>
+        </div>
+        <div class="process-card">
+          <div class="process-num">03 — DESIGN &amp; DEVELOP</div>
+          <h3>Design &amp; Develop</h3>
+          <p>Build the proposed solution.</p>
+        </div>
+        <div class="process-card">
+          <div class="process-num">04 — TEST &amp; REFINE</div>
+          <h3>Test &amp; Refine</h3>
+          <p>Test, debug and improve the implementation.</p>
+        </div>
+        <div class="process-card">
+          <div class="process-num">05 — DELIVER</div>
+          <h3>Deliver</h3>
+          <p>Provide the agreed working solution, prototype or product with appropriate documentation and handover.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <div>
+        <h2>Ready to build your software?</h2>
+        <p>Whether you're a business looking to establish your digital presence or a founder developing your next product, we help turn your requirements into working software.</p>
+      </div>
+      <div class="hero-actions">
+        <a href="/contact?wing=software" class="btn-primary">Discuss Your Software Project</a>
+        <a href="https://wa.me/917416636417?text=Hi%20Homies%20Software%20Wing%2C%20I%20would%20like%20to%20discuss%20a%20software%20project." target="_blank" rel="noopener noreferrer" class="btn-secondary">WhatsApp Us</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-card">
+      <div>
+        <div class="footer-links" style="margin-bottom: 10px;">
+          <a href="/">Home</a>
+          <a href="/software">Software</a>
+          <a href="/hardware">Hardware</a>
+          <a href="/contact?wing=software">Enquiry</a>
+          <a href="https://wa.me/917416636417" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="mailto:info@homiesstudio.com">Email</a>
+        </div>
+        <p style="color: rgba(0,0,0,0.62);">&copy; Homies Studio 2026</p>
+      </div>
+      <div class="footer-links">
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

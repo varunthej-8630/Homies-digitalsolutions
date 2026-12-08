@@ -1294,7 +1294,8 @@
       fullName: "",
       email: "",
       phone: "",
-      institution: ""
+      institution: "",
+      wingSource: ""
     };
 
     const stepNotes = [
@@ -1307,6 +1308,9 @@
     document.addEventListener("DOMContentLoaded", () => {
       // Support test step URL parameter (?step=1|2|3|4|success)
       const params = new URLSearchParams(window.location.search);
+      const wingParam = (params.get("wing") || "").toLowerCase();
+      if (wingParam === "software") enquiryData.wingSource = "Software Wing";
+      else if (wingParam === "hardware") enquiryData.wingSource = "Hardware Wing";
       const stepParam = params.get("step");
       if (stepParam) {
         if (stepParam === "2") {
@@ -1602,7 +1606,8 @@
           body.append(HOMIES_CONFIG.entryIds.projectDescription, enquiryData.projectDescription);
           body.append(HOMIES_CONFIG.entryIds.deadline, enquiryData.deadline);
           body.append(HOMIES_CONFIG.entryIds.budget, enquiryData.budget || "N/A");
-          body.append(HOMIES_CONFIG.entryIds.additionalInfo, enquiryData.additionalInfo || "N/A");
+          const notesWithWing = [enquiryData.wingSource ? `Source: ${enquiryData.wingSource}` : "", enquiryData.additionalInfo || ""].filter(Boolean).join(" | ");
+          body.append(HOMIES_CONFIG.entryIds.additionalInfo, notesWithWing || "N/A");
           body.append(HOMIES_CONFIG.entryIds.fullName, enquiryData.fullName);
           body.append(HOMIES_CONFIG.entryIds.email, enquiryData.email);
           body.append(HOMIES_CONFIG.entryIds.phone, enquiryData.phone);
@@ -1669,6 +1674,7 @@
         `*Name:* ${enquiryData.fullName}\n` +
         `*Contact:* ${enquiryData.phone} | ${enquiryData.email}\n` +
         (enquiryData.institution ? `*Institution/Company:* ${enquiryData.institution}\n` : ``) +
+        (enquiryData.wingSource ? `*Source Wing:* ${enquiryData.wingSource}\n` : ``) +
         `*Client Type:* ${enquiryData.whoAreYou}\n` +
         `*Services Needed:* ${enquiryData.services.join(", ")}\n` +
         `*Project Name:* ${enquiryData.projectName}\n` +
@@ -1684,9 +1690,11 @@
       }
 
       // Prepare Email mailto
-      const emailSubject = encodeURIComponent(`Project Enquiry: ${enquiryData.projectName} - ${enquiryData.fullName}`);
+      const wingTag = enquiryData.wingSource ? `[${enquiryData.wingSource}] ` : "";
+      const emailSubject = encodeURIComponent(`${wingTag}Project Enquiry: ${enquiryData.projectName} - ${enquiryData.fullName}`);
       const emailBody = encodeURIComponent(
         `Hi Homies Team,\n\n` +
+        (enquiryData.wingSource ? `Source Wing: ${enquiryData.wingSource}\n` : ``) +
         `Name: ${enquiryData.fullName}\n` +
         `Email: ${enquiryData.email}\n` +
         `WhatsApp/Phone: ${enquiryData.phone}\n` +
